@@ -1,0 +1,1506 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arena 22</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--felt:#1f7a4d;--felt2:#145a37;--wood:#5a3a22;--red:#d94b4b;--goldbtn:#e0b84f;--r:14px;
+--bg:#f3f5f2;--panel:#ffffff;--panel2:#eef2ee;--line:#dce3dd;--text:#16231c;--mute:#5d7066;--input:#ffffff;--gold:#9a6b00;
+--hdr:rgba(255,255,255,.92);--ok-bg:#e2f4e9;--ok-tx:#1b7543;--no-bg:#fde7e7;--no-tx:#b42318;--pend-bg:#fff3d1;--pend-tx:#875800;
+--resv-bg:#fff3d1;--pay-bg:#fff8e5;--pay-line:#efd9a0;--shadow:0 6px 18px rgba(20,40,30,.08);--ov:rgba(10,20,15,.45);color-scheme:light}
+:root[data-theme="dark"]{--bg:#0c1411;--panel:#131f1a;--panel2:#1a2a23;--line:#24372e;--text:#e8f0ec;--mute:#8ea79a;--input:#0e1814;--gold:#e0b84f;
+--hdr:rgba(12,20,17,.94);--ok-bg:#1b3a2a;--ok-tx:#7fd8a6;--no-bg:#4d1c1c;--no-tx:#ff9d9d;--pend-bg:#463812;--pend-tx:#e0b84f;
+--resv-bg:#2a2410;--pay-bg:#2a2410;--pay-line:#4a3c14;--shadow:0 10px 26px rgba(0,0,0,.45);--ov:rgba(0,0,0,.7);color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--text);font:15px/1.45 Inter,system-ui,-apple-system,sans-serif;min-height:100vh;transition:background .2s,color .2s}
+a{color:var(--gold)}
+button,input,select,textarea{font:inherit;color:inherit}
+h2{font-size:22px}h3{font-size:18px;margin-bottom:14px}h4{font-size:15px;margin-bottom:12px}
+.mute{color:var(--mute)}.sm{font-size:13px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--line);background:var(--panel2);padding:10px 14px;border-radius:10px;cursor:pointer;font-weight:600;text-decoration:none;color:var(--text)}
+.btn:hover{filter:brightness(1.05)}
+.btn.primary{background:var(--felt);border-color:var(--felt);color:#fff}
+.btn.danger{background:var(--red);border-color:var(--red);color:#fff}
+.btn.gold{background:var(--goldbtn);border-color:var(--goldbtn);color:#1d1606}
+.btn.ghost{background:transparent}
+.btn.sm{padding:6px 10px;font-size:13px}
+.btn.full{width:100%}
+.btn:disabled{opacity:.5;cursor:default}
+.themebtn{width:38px;height:38px;padding:0;border-radius:50%;font-size:17px;line-height:1}
+.themebtn.float{position:fixed;top:14px;right:14px;z-index:20;box-shadow:var(--shadow);background:var(--panel)}
+input,select,textarea{width:100%;background:var(--input);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-top:6px;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--felt)}
+option:disabled{color:#999}
+label{display:block;font-size:13px;color:var(--mute);margin-bottom:12px;font-weight:500}
+label.chk{display:flex;align-items:center;gap:10px;color:var(--text);font-size:14px}
+label.chk input{width:18px;height:18px;margin:0;accent-color:var(--felt)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:480px){.row2{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-bottom:14px;box-shadow:var(--shadow)}
+.cardhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.cardhead h4{margin:0}
+.empty{text-align:center;color:var(--mute);padding:40px 16px}
+header.top{position:sticky;top:0;z-index:5;background:var(--hdr);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hrow{display:flex;align-items:center;gap:10px;padding:12px 16px;max-width:1200px;margin:auto}
+.logo{height:34px;width:auto;flex:0 0 auto;display:block}
+.logo.big{height:auto;width:104px;margin:4px auto 14px}
+.logo.ico{height:30px;width:30px}
+@media(max-width:520px){.hrow .logo:not(.ico){display:none}.hrow .logo.ico{display:block!important}}
+.hrow .logo.ico{display:none}
+:root[data-theme="dark"] .logo{filter:invert(1)}
+.cathead{display:flex;align-items:center;gap:10px;margin:22px 0 12px;font-size:18px;font-weight:800}
+.cathead:first-of-type{margin-top:4px}
+.cathead .cico{width:30px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center;background:var(--panel2);border:1px solid var(--line)}
+.cathead .cico svg{width:20px;height:20px}
+.cathead small{font-size:12px;font-weight:600;color:var(--mute);background:var(--panel2);border:1px solid var(--line);border-radius:99px;padding:2px 9px}
+.felt svg.art{width:62%;max-height:70%;filter:drop-shadow(0 3px 4px rgba(0,0,0,.35))}
+.felt.pool{background:radial-gradient(ellipse at center,#2f7fd0 0%,#1d5fa8 45%,#123e73 100%)}
+.felt.ps5{background:radial-gradient(ellipse at 50% 40%,#28345c 0%,#121a33 55%,#070a14 100%);border:8px solid #111;border-bottom-width:12px;box-shadow:inset 0 0 26px rgba(80,120,255,.25),0 2px 0 #000}
+.felt.ps5::before{display:none}
+.felt.carrom{background:radial-gradient(ellipse at center,#e3b574 0%,#c98f4a 55%,#9c6630 100%);border-color:#3b2414}
+.felt.carrom::before{background-position:0 0,100% 0,0 100%,100% 100%,0 0,0 0}
+.felt.carrom .timer,.felt.carrom .bill,.felt.carrom .meta{text-shadow:0 2px 6px rgba(0,0,0,.8)}
+.felt.carrom .idle{color:#3b2414;opacity:.85;font-weight:600}
+.danger-zone{border-color:var(--red)}
+.danger-zone h4{color:var(--red)}
+.cbgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:700px){.cbgrid{grid-template-columns:1fr}}
+td.in{color:var(--ok-tx)}td.out{color:var(--no-tx)}
+tr.sub td{font-weight:700;background:var(--panel2)}
+.paybox{border:1px solid var(--line);border-radius:12px;padding:12px 12px 2px;margin-bottom:12px}
+.inl{width:auto!important;margin:0!important;padding:3px 6px!important;font-weight:700}
+.tag{display:inline-block;font-size:10px;font-weight:700;padding:1px 6px;border-radius:99px;background:var(--pend-bg);color:var(--pend-tx);margin-left:4px;vertical-align:middle}
+.modal.wide{max-width:820px}
+.cpos{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:14px;align-items:start}
+.modal .cpos{grid-template-columns:minmax(0,1fr) 300px}
+@media(max-width:860px){.cpos,.modal .cpos{grid-template-columns:1fr}}
+.cfil{display:flex;gap:6px;overflow-x:auto;margin-bottom:10px;padding-bottom:2px}
+.cfil button{flex:0 0 auto;border:1px solid var(--line);background:var(--panel);border-radius:99px;padding:6px 12px;font-weight:600;color:var(--mute);cursor:pointer;font-size:13px}
+.cfil button.on{background:var(--felt);border-color:var(--felt);color:#fff}
+.csearch{margin:0 0 10px!important}
+.ctiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px}
+.ctile{position:relative;background:linear-gradient(hsl(var(--h) 70% 50% / .14),transparent 70%),var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 6px 10px;text-align:center;cursor:pointer;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--text);font:inherit;user-select:none;-webkit-tap-highlight-color:transparent;transition:transform .08s}
+.ctile:active{transform:scale(.95)}
+.ctile .em{font-size:30px;line-height:1.15}
+.ctile .nm{font-weight:700;font-size:13px;line-height:1.2;word-break:break-word}
+.ctile .pr{font-size:12px;color:var(--gold);font-weight:700}
+.ctile .qb{position:absolute;top:6px;right:6px;background:var(--felt);color:#fff;border-radius:99px;min-width:22px;height:22px;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;padding:0 6px}
+@media(max-width:520px){.ctiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.ctile{padding:10px 4px 8px}.ctile .em{font-size:26px}.ctile .nm{font-size:12px}}
+.ctile.sel{border-color:var(--felt);box-shadow:0 0 0 2px var(--felt) inset}
+.ccart{position:sticky;top:118px}
+.modal .ccart{position:static}
+.cline{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.cline .n{flex:1;min-width:0}.cline .n small{display:block;color:var(--mute);font-size:12px}
+.cline .qty .btn{width:30px;padding:4px 0}
+.cempty{color:var(--mute);font-size:13px;text-align:center;padding:14px 0}
+.cbar{display:none}
+@media(max-width:860px){.cbar{display:flex;position:sticky;bottom:10px;z-index:4;justify-content:space-between;align-items:center;background:var(--felt);color:#fff;border-radius:14px;padding:12px 16px;margin-top:12px;font-weight:700;box-shadow:0 8px 20px rgba(0,0,0,.25);cursor:pointer}}
+.emopick{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
+.emopick button{width:40px;height:40px;font-size:20px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);cursor:pointer}
+.emopick button.on{border-color:var(--felt);box-shadow:0 0 0 2px var(--felt) inset}
+.stobar{height:14px;border-radius:99px;background:var(--panel2);border:1px solid var(--line);overflow:hidden}
+.stobar i{display:block;height:100%;border-radius:99px;transition:width .4s}
+.stotxt{margin:8px 0 4px;font-size:15px}
+.stowarn{background:#fdecec;color:#8a1c1c;border:1px solid #f3c0c0;border-radius:10px;padding:10px 12px;font-size:13px;margin-top:8px}
+:root[data-theme="dark"] .stowarn{background:#3a1717;color:#ffb3b3;border-color:#6b2a2a}
+.kcard .khead{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:8px}
+.kcard .kbal{font-size:22px;font-weight:800;color:var(--red)}
+.paybox h5{font-size:13px;margin-bottom:8px;display:flex;justify-content:space-between}
+.brand{font-weight:800;letter-spacing:.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chip{font-size:11px;padding:3px 8px;border-radius:99px;background:var(--pend-bg);color:var(--pend-tx);text-transform:uppercase;font-weight:700;letter-spacing:.5px}
+nav.tabs{display:flex;gap:6px;padding:0 16px 10px;max-width:1200px;margin:auto;overflow-x:auto}
+nav.tabs button{flex:0 0 auto;background:none;border:none;padding:8px 14px;border-radius:99px;color:var(--mute);font-weight:600;cursor:pointer}
+nav.tabs button.on{background:var(--felt);color:#fff}
+.badge{background:var(--red);color:#fff;border-radius:99px;font-size:11px;padding:1px 6px;margin-left:6px}
+main{max-width:1200px;margin:auto;padding:16px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:16px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;box-shadow:var(--shadow)}
+.stat span{font-size:12px;color:var(--mute)}.stat b{display:block;font-size:20px;margin-top:2px;font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.tcard,.bcard{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:14px;display:flex;flex-direction:column;gap:12px;box-shadow:var(--shadow)}
+.tcard.run{border-color:#2f8a5c;box-shadow:0 0 0 1px #2f8a5c55,var(--shadow)}
+.thead{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.tname{font-weight:700;font-size:17px}.ttype{font-size:13px;color:var(--mute);text-decoration:none}
+.pill{font-size:11px;font-weight:700;padding:4px 9px;border-radius:99px;white-space:nowrap}
+.p-free,.p-ok{background:var(--ok-bg);color:var(--ok-tx)}.p-run,.p-no{background:var(--no-bg);color:var(--no-tx)}.p-pend{background:var(--pend-bg);color:var(--pend-tx)}
+.felt{position:relative;aspect-ratio:2/1;border-radius:12px;background:radial-gradient(ellipse at center,#24915b 0%,var(--felt) 45%,var(--felt2) 100%);border:10px solid var(--wood);box-shadow:inset 0 0 22px rgba(0,0,0,.5),0 2px 0 #3a2414;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:2px;color:#fff}
+.felt::before{content:"";position:absolute;inset:-8px;pointer-events:none;background-image:radial-gradient(circle,#050505 52%,transparent 58%),radial-gradient(circle,#050505 52%,transparent 58%),radial-gradient(circle,#050505 52%,transparent 58%),radial-gradient(circle,#050505 52%,transparent 58%),radial-gradient(circle,#050505 52%,transparent 58%),radial-gradient(circle,#050505 52%,transparent 58%);background-size:15px 15px;background-repeat:no-repeat;background-position:0 0,50% 0,100% 0,0 100%,50% 100%,100% 100%}
+.timer{font-size:28px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:1px;text-shadow:0 2px 6px rgba(0,0,0,.55)}
+.bill{font-size:16px;color:#ffd76a;font-weight:700;text-shadow:0 1px 4px rgba(0,0,0,.55)}
+.meta{font-size:12px;color:#e2f3ea;opacity:.9}
+.ball{width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#d0d0d0 70%,#999);box-shadow:2px 3px 5px rgba(0,0,0,.45)}
+.idle{font-size:12px;color:#d8efe2;opacity:.8;margin-top:6px}
+.btnrow{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.btnrow.two{grid-template-columns:1fr 1fr}.btnrow .btn{padding:9px 6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;font-size:12px}.chips span{background:var(--panel2);border:1px solid var(--line);border-radius:99px;padding:3px 9px}
+.citem{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:14px}.citem:last-child{border-bottom:0}
+.qty{display:flex;align-items:center;gap:8px}.qty b{min-width:22px;text-align:center}.qty .btn{width:32px;padding:5px 0}
+.added{background:var(--panel2);border-radius:10px;padding:8px 12px;margin-bottom:12px}
+table.peak td,table.peak th{padding:6px 8px}table.peak input[type=time]{width:auto;margin:0;padding:6px 8px}table.peak input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:var(--felt)}
+.peaknow{color:var(--no-tx)}
+.resv{font-size:12px;color:var(--pend-tx);background:var(--resv-bg);border-radius:8px;padding:6px 10px;font-weight:600}
+.blist{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.rows>div{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.rows>div:last-child{border-bottom:0}.rows span{color:var(--mute)}.rows b{text-align:right}
+.note{font-size:13px;color:var(--mute);font-style:italic}
+.toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.toolbar input{width:auto;margin:0;padding:7px 10px}
+.seg{display:inline-flex;background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:3px;gap:2px;max-width:100%;overflow-x:auto}
+.seg button{background:none;border:none;padding:7px 14px;border-radius:99px;color:var(--mute);font-weight:600;cursor:pointer;white-space:nowrap}
+.seg button.on{background:var(--felt);color:#fff}
+.seg.full{display:flex;margin-bottom:16px}.seg.full button{flex:1}
+.scroll{overflow-x:auto}
+table.list{width:100%;border-collapse:collapse;font-size:14px}
+table.list th{color:var(--mute);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.4px}
+table.list th,table.list td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+table.list td.num,table.list th.num{text-align:right;font-variant-numeric:tabular-nums}
+.linkbox{display:flex;gap:8px;align-items:center}.linkbox input{margin:0}
+.ov{position:fixed;inset:0;background:var(--ov);display:flex;align-items:flex-end;justify-content:center;z-index:50}
+.modal{background:var(--panel);border:1px solid var(--line);border-radius:18px 18px 0 0;width:100%;max-width:440px;max-height:92vh;overflow:auto;padding:18px}
+@media(min-width:600px){.ov{align-items:center;padding:16px}.modal{border-radius:18px}}
+.mact{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;align-items:center;margin-top:4px}
+.total{display:flex;justify-content:space-between;align-items:center;font-size:16px;margin:4px 0 16px}.total b{color:var(--gold);font-size:26px}
+pre.msg{white-space:pre-wrap;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px;font:13px/1.5 Inter,sans-serif;margin-bottom:14px}
+.shot{width:100%;border-radius:10px;margin-bottom:12px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--felt);color:#fff;padding:10px 16px;border-radius:10px;font-weight:600;z-index:99;transition:.25s;max-width:90vw;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.toast.err{background:var(--red)}.toast.show{opacity:1;transform:translate(-50%,0)}
+.center{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px}
+.login{width:100%;max-width:360px;text-align:center}.login form{text-align:left;margin-top:4px}
+.login p{margin:4px 0 18px}
+.demo{font-size:12px;color:var(--gold);margin-top:12px!important}
+.link{display:inline-block;margin-top:14px;font-size:14px}
+.bookwrap{max-width:560px;margin:auto;padding:24px 16px 40px}
+.hero{text-align:center;padding:16px 0 22px}.hero h1{font-size:26px}.hero p{color:var(--mute)}
+.est{display:flex;justify-content:space-between;align-items:center;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:12px}.est b{color:var(--gold);font-size:18px}
+.pay{background:var(--pay-bg);border:1px solid var(--pay-line);border-radius:10px;padding:12px 14px;margin-bottom:12px;font-size:14px}.pay b{font-size:18px;color:var(--gold);display:block}
+.foot{text-align:center;color:var(--mute);font-size:13px;margin-top:16px}
+.ok-ico{width:56px;height:56px;border-radius:50%;background:var(--felt);color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 12px;font-size:28px}
+</style>
+<script>try{if(localStorage.getItem("a22_theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+</head>
+<body>
+<div id="app"><div class="center"><div class="empty">Loading…</div></div></div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+<script>
+/* =====================================================================
+   ARENA 22 — POS + Online Booking
+   ---------------------------------------------------------------------
+   SETUP: Firebase project ki config yahan paste karein.
+   Agar apiKey khali ho to app DEMO MODE mein chalti hai (browser storage,
+   passwords: admin123 / staff123).
+   ===================================================================== */
+const FIREBASE_CONFIG = {
+  apiKey: "",
+  authDomain: "",
+  databaseURL: "",
+  projectId: "",
+  appId: ""
+};
+const ADMIN_EMAIL = "admin@arena22.local";   // Firebase Auth mein yeh 2 users banayein
+const STAFF_EMAIL = "staff@arena22.local";
+const CURRENCY = "Rs";
+/* Reset test data password ka SHA-256 hash (asal password yahan na likhein, ye file public hai).
+   Password badalna ho to naye password ka sha256 yahan paste karein. */
+const RESET_HASH = "f687b622834fd0cbf23f4be3dcff50cf86a0d4de6bcf4902491b976797d057a3";
+/* ===================================================================== */
+const LOGO = "data:image/png;base64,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";
+const BALL = "data:image/png;base64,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";
+const logoImg = cls => `<img class="logo ${cls || ''}" src="${LOGO}" alt="">` + (cls ? '' : `<img class="logo ico" src="${BALL}" alt="">`);
+
+/* ---------------- game categories ---------------- */
+const SV_SNK = `<svg class="art" viewBox="0 0 120 50"><g stroke="rgba(0,0,0,.25)" stroke-width=".6">${[[70,25],[77,21],[77,29],[84,17],[84,25],[84,33],[91,13],[91,21],[91,29],[91,37]].map(([x,y]) => `<circle cx="${x}" cy="${y}" r="3.6" fill="#d42a2a"/>`).join('')}<circle cx="99" cy="25" r="3.6" fill="#111"/><circle cx="62" cy="25" r="3.6" fill="#e75ab6"/><circle cx="22" cy="25" r="3.8" fill="#fafafa"/></g></svg>`;
+const SV_POOL = `<svg class="art" viewBox="0 0 120 50"><g stroke="rgba(0,0,0,.25)" stroke-width=".6">${[[70,25,'#f2c230'],[77,21,'#1f4fd1'],[77,29,'#d42a2a'],[84,17,'#6b2fb3'],[84,25,'#111'],[84,33,'#f07a1a'],[91,13,'#1f8a3c'],[91,21,'#8a1c1c'],[91,29,'#f2c230'],[91,37,'#1f4fd1']].map(([x,y,c]) => `<circle cx="${x}" cy="${y}" r="3.8" fill="${c}"/>`).join('')}<circle cx="84" cy="25" r="1.6" fill="#fff"/><circle cx="24" cy="25" r="3.9" fill="#fafafa"/></g></svg>`;
+const SV_PS5 = `<svg class="art" viewBox="0 0 120 64"><path d="M34 12h52c11 0 17 8 20 19l5 17c2 9-7 14-13 7L87 44H33L22 55c-6 7-15 2-13-7l5-17c3-11 9-19 20-19z" fill="#eef1f8"/><path d="M33 44h54" stroke="#c9cfdd"/><rect x="27" y="21" width="5" height="15" rx="1.2" fill="#2a3352"/><rect x="22" y="26" width="15" height="5" rx="1.2" fill="#2a3352"/><circle cx="87" cy="22" r="3" fill="#2fb0a5"/><circle cx="94" cy="28.5" r="3" fill="#e2505e"/><circle cx="80" cy="28.5" r="3" fill="#d977c9"/><circle cx="87" cy="35" r="3" fill="#5a8be8"/><circle cx="47" cy="38" r="5.5" fill="#2a3352"/><circle cx="73" cy="38" r="5.5" fill="#2a3352"/><rect x="50" y="16" width="20" height="10" rx="3" fill="#d7dcea"/></svg>`;
+const SV_CAR = `<svg class="art" viewBox="0 0 120 56"><g transform="translate(60 28)"><circle r="22" fill="none" stroke="#3b2414" stroke-width="1.4"/><circle r="9" fill="none" stroke="#8a1c1c" stroke-width="1.2"/>${[0,60,120,180,240,300].map((a, i) => `<circle cx="${(Math.cos(a * Math.PI / 180) * 6.5).toFixed(1)}" cy="${(Math.sin(a * Math.PI / 180) * 6.5).toFixed(1)}" r="3" fill="${i % 2 ? '#f4ead2' : '#1b1b1b'}" stroke="rgba(0,0,0,.3)" stroke-width=".5"/>`).join('')}${[30,90,150,210,270,330].map((a, i) => `<circle cx="${(Math.cos(a * Math.PI / 180) * 12.5).toFixed(1)}" cy="${(Math.sin(a * Math.PI / 180) * 12.5).toFixed(1)}" r="3" fill="${i % 2 ? '#1b1b1b' : '#f4ead2'}" stroke="rgba(0,0,0,.3)" stroke-width=".5"/>`).join('')}<circle r="3" fill="#c81e3a"/></g><circle cx="60" cy="52" r="3.6" fill="#fff" stroke="#3b2414" stroke-width=".6"/></svg>`;
+const CATS = [
+  {k:'Snooker', word:'Frame', cls:'snooker', art:SV_SNK, emoji:'🎱', ico:`<svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8" fill="#d42a2a"/><circle cx="7.5" cy="7" r="2.2" fill="#fff" opacity=".55"/></svg>`},
+  {k:'8 Ball Pool', word:'Frame', cls:'pool', art:SV_POOL, emoji:'🎱', ico:`<svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8" fill="#111"/><circle cx="10" cy="9" r="3.6" fill="#fff"/><text x="10" y="11.2" font-size="5.5" font-weight="700" text-anchor="middle" fill="#111" font-family="Arial">8</text></svg>`},
+  {k:'PS5', word:'Match', cls:'ps5', art:SV_PS5, emoji:'🎮', ico:`<svg viewBox="0 0 20 20"><path d="M6 5h8c2 0 3 1.4 3.5 3.2l1 3.6c.4 1.6-1.2 2.4-2.2 1.3L14.4 11H5.6l-1.9 2.1c-1 1.1-2.6.3-2.2-1.3l1-3.6C3 6.4 4 5 6 5z" fill="#3b4a7a"/><circle cx="13.6" cy="7.8" r=".9" fill="#fff"/><rect x="5.2" y="7.2" width="3" height="1" fill="#fff"/><rect x="6.2" y="6.2" width="1" height="3" fill="#fff"/></svg>`},
+  {k:'Carrom', word:'Match', cls:'carrom', art:SV_CAR, emoji:'🎯', ico:`<svg viewBox="0 0 20 20"><rect x="2" y="2" width="16" height="16" rx="2" fill="#d6a15c" stroke="#3b2414" stroke-width="1.2"/><circle cx="10" cy="10" r="4" fill="none" stroke="#3b2414"/><circle cx="10" cy="10" r="1.6" fill="#c81e3a"/><circle cx="3.6" cy="3.6" r="1.2" fill="#111"/><circle cx="16.4" cy="3.6" r="1.2" fill="#111"/><circle cx="3.6" cy="16.4" r="1.2" fill="#111"/><circle cx="16.4" cy="16.4" r="1.2" fill="#111"/></svg>`}
+];
+const catOf = t => { const s = String((t && t.type) || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+  return CATS.find(c => c.k.toLowerCase().replace(/[^a-z0-9]/g, '') === s) || (/pool/.test(s) ? CATS[1] : /ps|play/.test(s) ? CATS[2] : /carrom/.test(s) ? CATS[3] : CATS[0]); };
+const wordOf = t => catOf(t).word;
+
+const DEMO = !FIREBASE_CONFIG.apiKey;
+const DEF = {clubName:'Arena 22', whatsapp:'', openTime:'12:00', closeTime:'03:00', dayStartHour:6, roundTo:0,
+  payTitle:'', payNumber:'', payBank:'', bookingNote:'', requireScreenshot:true, bookingOpen:true};
+const S = {settings:{...DEF}, tables:{}, bookings:{}, sessions:{}, khata:{}, ccart:{}, role:null, view:'tables', btab:'pending', unsub:[], mode:'pos'};
+let DB, AUTH;
+
+/* ---------------- data layer ---------------- */
+if (!DEMO) {
+  firebase.initializeApp(FIREBASE_CONFIG);
+  const fdb = firebase.database(), fa = firebase.auth();
+  let off = 0; fdb.ref('.info/serverTimeOffset').on('value', s => off = s.val() || 0);
+  const warn = p => e => console.warn(p, e.message);
+  DB = {
+    on(p, cb){ const r = fdb.ref(p), h = s => cb(s.val()); r.on('value', h, warn(p)); return () => r.off('value', h); },
+    onRange(p, c, f, t, cb){ const q = fdb.ref(p).orderByChild(c).startAt(f).endAt(t), h = s => cb(s.val()); q.on('value', h, warn(p)); return () => q.off('value', h); },
+    get: p => fdb.ref(p).get().then(s => s.val()),
+    getRange: (p, c, f, t) => fdb.ref(p).orderByChild(c).startAt(f).endAt(t).get().then(s => s.val()),
+    set: (p, v) => fdb.ref(p).set(v),
+    update: (p, o) => fdb.ref(p || '/').update(o),
+    push: (p, v) => { const r = fdb.ref(p).push(); return r.set(v).then(() => r.key); },
+    remove: p => fdb.ref(p).remove(),
+    key: () => fdb.ref().push().key,
+    now: () => Date.now() + off
+  };
+  const roleOf = u => { if (!u) return null; const e = (u.email || '').toLowerCase();
+    return e === ADMIN_EMAIL.toLowerCase() ? 'admin' : e === STAFF_EMAIL.toLowerCase() ? 'staff' : null; };
+  AUTH = {
+    watch: cb => fa.onAuthStateChanged(u => cb(roleOf(u))),
+    login: (role, pw) => fa.signInWithEmailAndPassword(role === 'admin' ? ADMIN_EMAIL : STAFF_EMAIL, pw),
+    logout: () => fa.signOut()
+  };
+} else {
+  const LS = 'arena22_demo_v1';
+  const clone = v => v == null ? null : JSON.parse(JSON.stringify(v));
+  const seed = () => ({settings:{...DEF}, tables:{
+    t1:{name:'Snooker 1',type:'Snooker',unit:'min',ppm:8,ppmPeak:10,order:1,status:'free'},
+    t2:{name:'Snooker 2',type:'Snooker',unit:'min',ppm:8,ppmPeak:10,order:2,status:'free'},
+    t3:{name:'Pool 1',type:'8 Ball Pool',unit:'min',ppm:5,ppmPeak:7,order:3,status:'free'},
+    t4:{name:'PS5 - A',type:'PS5',unit:'hr',ppm:5,ppmPeak:400 / 60,order:4,status:'free'},
+    t5:{name:'PS5 - B',type:'PS5',unit:'hr',ppm:5,ppmPeak:400 / 60,order:5,status:'free'},
+    t6:{name:'Carrom 1',type:'Carrom',unit:'hr',ppm:200 / 60,ppmPeak:250 / 60,order:6,status:'free'}},
+    canteen:{c1:{name:'Water bottle',price:80,cat:'Drinks',emoji:'💧'},c2:{name:'Cold drink',price:120,cat:'Drinks',emoji:'🥤'},c3:{name:'Chips',price:70,cat:'Snacks',emoji:'🍟'},
+      c4:{name:'Tea',price:60,cat:'Tea & Coffee',emoji:'🍵'},c5:{name:'Coffee',price:150,cat:'Tea & Coffee',emoji:'☕'},c6:{name:'Biscuits',price:50,cat:'Snacks',emoji:'🍪'},
+      c7:{name:'Sandwich',price:250,cat:'Food',emoji:'🥪'},c8:{name:'Juice',price:100,cat:'Drinks',emoji:'🧃'}}});
+  let mem = null; try { mem = JSON.parse(localStorage.getItem(LS)); } catch(e) {}
+  if (!mem) mem = seed();
+  const L = [];
+  const parts = p => String(p).split('/').filter(Boolean);
+  const g = p => { let o = mem; for (const k of parts(p)) { if (o == null || typeof o !== 'object') return null; o = o[k]; } return o === undefined ? null : clone(o); };
+  const s = (p, v) => { const ks = parts(p); if (!ks.length) { mem = clone(v) || {}; return; } let o = mem;
+    for (let i = 0; i < ks.length - 1; i++) { if (o[ks[i]] == null || typeof o[ks[i]] !== 'object') o[ks[i]] = {}; o = o[ks[i]]; }
+    const last = ks[ks.length - 1]; if (v == null) delete o[last]; else o[last] = clone(v); };
+  const filt = (v, f) => { if (!f || !v) return v; const out = {}; for (const k in v) { const x = v[k] && v[k][f.child]; if (x >= f.from && x <= f.to) out[k] = v[k]; } return out; };
+  const fire = () => L.forEach(l => l.cb(filt(g(l.path), l.f)));
+  const emit = () => { try { localStorage.setItem(LS, JSON.stringify(mem)); } catch(e) {} fire(); };
+  window.addEventListener('storage', e => { if (e.key === LS) { try { mem = JSON.parse(e.newValue) || mem; } catch(_) {} fire(); } });
+  const sub = l => { L.push(l); setTimeout(() => l.cb(filt(g(l.path), l.f))); return () => { const i = L.indexOf(l); if (i >= 0) L.splice(i, 1); }; };
+  DB = {
+    on: (path, cb) => sub({path, cb}),
+    onRange: (path, child, from, to, cb) => sub({path, cb, f:{child, from, to}}),
+    get: async p => g(p),
+    getRange: async (p, child, from, to) => filt(g(p), {child, from, to}),
+    set: async (p, v) => { s(p, v); emit(); },
+    update: async (p, o) => { for (const k in o) s(p + '/' + k, o[k]); emit(); },
+    push: async (p, v) => { const k = DB.key(); s(p + '/' + k, v); emit(); return k; },
+    remove: async p => { s(p, null); emit(); },
+    key: () => '-' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
+    now: () => Date.now()
+  };
+  let cur = null, cbs = []; try { cur = sessionStorage.getItem('a22_role'); } catch(e) {}
+  AUTH = {
+    watch(cb){ cbs.push(cb); setTimeout(() => cb(cur)); },
+    async login(role, pw){ if (pw !== (role === 'admin' ? 'admin123' : 'staff123')) throw {code:'auth/wrong-password'};
+      cur = role; try { sessionStorage.setItem('a22_role', role); } catch(e) {} cbs.forEach(f => f(cur)); },
+    async logout(){ cur = null; try { sessionStorage.removeItem('a22_role'); } catch(e) {} cbs.forEach(f => f(null)); }
+  };
+}
+
+/* ---------------- helpers ---------------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad = n => String(n).padStart(2, '0');
+const money = n => CURRENCY + ' ' + Math.round(+n || 0).toLocaleString('en-US');
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+const isAdmin = () => S.role === 'admin';
+const hmOf = ts => { const d = new Date(ts); return pad(d.getHours()) + ':' + pad(d.getMinutes()); };
+/* "HH:MM" ko ref waqt ke qareeb wale timestamp mein badlo (ref se aage ho to pichla din) */
+const tsFromHM = (v, ref) => { const [h, m] = String(v).split(':').map(Number); const d = new Date(ref); d.setHours(h, m || 0, 0, 0); let t = d.getTime(); if (t > ref + 60000) t -= 86400000; return t; };
+const backLimit = () => isAdmin() ? 24 * 3600000 : 3 * 3600000;   /* staff max 3 ghante peeche ka time */
+const ymd = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+const addDays = (s, n) => { const d = new Date(s + 'T00:00:00'); d.setDate(d.getDate() + n); return ymd(d); };
+const bizDate = ts => ymd(new Date(ts - (+S.settings.dayStartHour || 0) * 3600000));
+const prettyDate = s => new Date(s + 'T00:00:00').toLocaleDateString('en-GB', {weekday:'short', day:'numeric', month:'short'});
+const fmtTime = ts => new Date(ts).toLocaleTimeString('en-US', {hour:'numeric', minute:'2-digit'});
+const fmtDur = ms => { const s = Math.max(0, Math.floor(ms / 1000)); return pad(Math.floor(s / 3600)) + ':' + pad(Math.floor(s % 3600 / 60)) + ':' + pad(s % 60); };
+const hm12 = s => { let [h, m] = String(s).split(':').map(Number); h %= 24; return ((h % 12) || 12) + ':' + pad(m) + (h >= 12 ? ' PM' : ' AM'); };
+const hhmm2m = s => { const [h, m] = String(s || '0:0').split(':').map(Number); return h * 60 + (m || 0); };
+function tmin(s){ let t = hhmm2m(s); const o = hhmm2m(S.settings.openTime), c = hhmm2m(S.settings.closeTime); if (c <= o && t < o) t += 1440; return t; }
+const overlap = (a, ah, b, bh) => a < b + bh * 60 && b < a + ah * 60;
+const bookTs = b => new Date(b.date + 'T00:00:00').getTime() + tmin(b.time) * 60000;
+const waLink = (phone, text) => `https://api.whatsapp.com/send?phone=${waNum(phone)}${text ? '&text=' + encodeURIComponent(text) : ''}`;
+function waNum(p){ let d = String(p).replace(/\D/g, ''); if (d.startsWith('0')) d = '92' + d.slice(1); else if (d.length === 10 && d[0] === '3') d = '92' + d; return d; }
+const bookUrl = () => location.href.split('#')[0] + '#/book';
+const sortedTables = () => Object.entries(S.tables || {}).map(([id, t]) => ({id, ...t}))
+  .sort((a, b) => (a.order || 0) - (b.order || 0) || String(a.name).localeCompare(String(b.name), undefined, {numeric:true}));
+function toast(m, err){ const t = document.createElement('div'); t.className = 'toast' + (err ? ' err' : ''); t.textContent = m; document.body.appendChild(t);
+  setTimeout(() => t.classList.add('show'), 10); setTimeout(() => { t.classList.remove('show'); setTimeout(() => t.remove(), 300); }, 2800); }
+function openModal(html, sticky){ closeModal(); const o = document.createElement('div'); o.className = 'ov'; o.id = 'ov';
+  o.innerHTML = `<div class="modal">${html}</div>`; o.onclick = e => { if (e.target === o && !sticky) closeModal(); }; document.body.appendChild(o);
+  const f = o.querySelector('[autofocus]'); if (f) setTimeout(() => f.focus(), 60); return o; }
+function closeModal(){ const o = $('#ov'); if (o) o.remove(); }
+function copyText(t, what){ (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast((what || 'Link') + ' copied')).catch(() => prompt('Copy:', t)); }
+function authErr(e){ const c = (e && e.code) || ''; if (/wrong-password|invalid-credential|invalid-login|user-not-found/.test(c)) return 'Wrong password';
+  if (/too-many/.test(c)) return 'Too many attempts. Try again later.'; if (/network/.test(c)) return 'No internet connection'; return (e && e.message) || 'Login failed'; }
+
+/* ---------------- theme ---------------- */
+const isDark = () => document.documentElement.dataset.theme === 'dark';
+const themeBtn = cls => `<button class="btn themebtn ${cls || ''}" onclick="toggleTheme()" title="Light / Dark" aria-label="Toggle theme">${isDark() ? '☀' : '☾'}</button>`;
+function toggleTheme(){ const d = !isDark(); if (d) document.documentElement.dataset.theme = 'dark'; else delete document.documentElement.dataset.theme;
+  try { localStorage.setItem('a22_theme', d ? 'dark' : 'light'); } catch(e) {}
+  document.querySelectorAll('.themebtn').forEach(b => b.textContent = d ? '☀' : '☾'); }
+
+/* ---------------- boot ---------------- */
+async function boot(){
+  if (!DEMO && typeof firebase === 'undefined') { $('#app').innerHTML = `<div class="center"><div class="empty">Could not connect. Check internet and refresh.</div></div>`; return; }
+  try { const r = await fetch('config.json?t=' + Date.now(), {cache:'no-store'}); if (r.ok) { const c = await r.json();
+    if (c && c.active === false) { $('#app').innerHTML = `<div class="center"><div class="card login">${logoImg('big')}<h3>Service paused</h3><p class="mute">${esc(c.message || 'Please contact the administrator.')}</p></div></div>`; return; } } } catch(e) {}
+  window.addEventListener('hashchange', () => location.reload());
+  S.mode = location.hash.startsWith('#/book') ? 'book' : 'pos';
+  DB.on('settings', v => { S.settings = {...DEF, ...(v || {})}; document.title = S.settings.clubName + (S.mode === 'book' ? ' — Book a Game' : ''); rerender(); });
+  if (S.mode === 'book') startBook();
+  else AUTH.watch(r => { S.role = r; if (r) startPos(); else { stopPos(); renderLogin(); } });
+  setInterval(tick, 1000);
+}
+function tick(){
+  const now = DB.now();
+  document.querySelectorAll('[data-live]').forEach(el => { const t = S.tables[el.dataset.live], l = liveOf(t); if (!l) return;
+    const a = el.querySelector('.timer'), b = el.querySelector('.bill'); if (a) a.textContent = fmtDur(curFrameMs(l, now)); if (b) b.textContent = money(totals(t, l, now).total); });
+  if (S.mode === 'pos' && S.role && S.today && bizDate(now) !== S.today) startPos();
+}
+
+/* ---------------- login ---------------- */
+function renderLogin(){
+  S.loginRole = S.loginRole || 'staff';
+  $('#app').innerHTML = `${themeBtn('float')}<div class="center"><div class="card login">${logoImg('big')}
+    <h2 class="clubName">${esc(S.settings.clubName)}</h2><p class="mute">Staff &amp; Admin login</p>
+    <div class="seg full">${['staff','admin'].map(r => `<button class="${S.loginRole === r ? 'on' : ''}" onclick="S.loginRole='${r}';renderLogin()">${cap(r)}</button>`).join('')}</div>
+    <form id="lf"><label>Password<input type="password" id="l_pw" autocomplete="current-password" required></label>
+    <button class="btn primary full" id="l_btn">Login as ${cap(S.loginRole)}</button></form>
+    ${DEMO ? `<p class="demo">Demo mode — passwords: admin123 / staff123</p>` : ''}
+    <a class="link" href="#/book">Customer booking page →</a></div></div>`;
+  $('#l_pw').focus();
+  $('#lf').onsubmit = async e => { e.preventDefault(); const b = $('#l_btn'); b.disabled = true;
+    try { await AUTH.login(S.loginRole, $('#l_pw').value); } catch(err) { toast(authErr(err), 1); b.disabled = false; } };
+}
+function doLogout(){ if (confirm('Logout?')) AUTH.logout(); }
+
+/* ---------------- POS shell ---------------- */
+function stopPos(){ S.unsub.forEach(f => { try { f(); } catch(e) {} }); S.unsub = []; }
+function startPos(){
+  stopPos();
+  const today = bizDate(DB.now()); S.today = today;
+  if ((S.view === 'settings' || S.view === 'cashbook') && !isAdmin()) S.view = 'tables';
+  S.unsub.push(DB.on('tables', v => { S.tables = v || {}; rerender(); }));
+  S.unsub.push(DB.on('canteen', v => { S.canteen = v || {}; if (S.view === 'settings') renderCanteenAdmin(); if (S.view === 'canteen') renderView(); }));
+  S.unsub.push(DB.on('khata', v => { S.khata = v || {}; rerender(); }));
+  S.unsub.push(DB.onRange('bookings', 'date', addDays(today, -7), '9999-12-31', v => { S.bookings = v || {}; rerender(); }));
+  S.unsub.push(DB.onRange('sessions', 'date', today, today, v => { S.sessions = v || {}; rerender(); if (S.view === 'sales') loadSales(); if (S.view === 'canteen') drawCanteenToday(); }));
+  renderShell();
+  setTimeout(autoStorageCheck, 4000);
+}
+const pendingCount = () => Object.values(S.bookings || {}).filter(b => b.status === 'pending').length;
+function renderShell(){
+  const n = pendingCount();
+  const tabs = [['tables','Games'],['canteen','Canteen'],['khata','Khata'],['bookings','Bookings'],['sales','Sales']]; if (isAdmin()) tabs.push(['cashbook','CashBook'], ['settings','Settings']);
+  $('#app').innerHTML = `<header class="top"><div class="hrow">${logoImg()}<div class="brand clubName">${esc(S.settings.clubName)}</div>
+    <span class="chip">${S.role}</span><div style="flex:1"></div>${themeBtn()}<button class="btn sm ghost" onclick="doLogout()">Logout</button></div>
+    <nav class="tabs">${tabs.map(([k, l]) => `<button class="${S.view === k ? 'on' : ''}" onclick="setView('${k}')">${l}${k === 'bookings' ? `<span class="badge" id="pendBadge" ${n ? '' : 'hidden'}>${n}</span>` : ''}</button>`).join('')}</nav>
+    </header><main id="view"></main>`;
+  renderView();
+}
+function setView(v){ S.view = v; renderShell(); }
+function renderView(){
+  const el = $('#view'); if (!el) return;
+  if (S.view === 'tables') el.innerHTML = viewTables();
+  else if (S.view === 'bookings') el.innerHTML = viewBookings();
+  else if (S.view === 'canteen') { el.innerHTML = viewCanteen(); wireCanteenTab(); }
+  else if (S.view === 'khata') el.innerHTML = viewKhata();
+  else if (S.view === 'sales') { el.innerHTML = viewSales(); loadSales(); }
+  else if (S.view === 'cashbook') { el.innerHTML = viewCashbook(); loadCashbook(); }
+  else if (S.view === 'settings') { el.innerHTML = viewSettings(); renderTablesAdmin(); renderCanteenAdmin(); loadStorage(); }
+}
+function rerender(){
+  document.querySelectorAll('.clubName').forEach(e => e.textContent = S.settings.clubName);
+  if (S.mode !== 'pos' || !S.role || !$('#view')) return;
+  const b = $('#pendBadge'); if (b) { const n = pendingCount(); b.textContent = n; b.hidden = !n; }
+  if (S.view === 'tables' || S.view === 'bookings' || S.view === 'khata') renderView();
+  else if (S.view === 'settings') renderTablesAdmin();
+}
+
+/* ---------------- live tables ---------------- */
+const ppmOf = t => t && t.ppm != null ? +t.ppm : (+(t && t.rate) || 0) / 60;
+const minsOf = ms => ms > 0 ? Math.ceil(ms / 60000) : 0;
+const amtOf = (mins, ppm) => Math.round(mins * (+ppm || 0));
+const roundBill = n => { const r = +S.settings.roundTo || 0; return r > 0 ? Math.ceil(n / r) * r : Math.round(n); };
+const ppmPeakOf = t => t && t.ppmPeak != null && t.ppmPeak !== '' ? +t.ppmPeak : ppmOf(t);
+const hasPeak = t => ppmPeakOf(t) !== ppmOf(t);
+const nfmt = n => +(+n).toFixed(2);
+const isHr = t => t && t.unit === 'hr';
+const unitTxt = t => isHr(t) ? '/hr' : '/min';
+const showRate = (t, ppm) => nfmt(isHr(t) ? ppm * 60 : ppm);
+const rateTxt = t => hasPeak(t) ? `${CURRENCY} ${showRate(t, ppmOf(t))}${unitTxt(t)} · Peak ${showRate(t, ppmPeakOf(t))}` : `${CURRENCY} ${showRate(t, ppmOf(t))}${unitTxt(t)}`;
+const nowRateTxt = (t, now) => hasPeak(t) ? (isPeakAt(now) ? `<b class="peaknow">Peak</b> ${CURRENCY} ${showRate(t, ppmPeakOf(t))}${unitTxt(t)}` : `Off-peak ${CURRENCY} ${showRate(t, ppmOf(t))}${unitTxt(t)}`) : rateTxt(t);
+const DAYS = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const DEF_PEAK = {0:{on:true, all:true}, 1:{on:true, from:'18:00', to:'02:00'}, 2:{on:true, from:'18:00', to:'02:00'}, 3:{on:true, from:'18:00', to:'02:00'},
+  4:{on:true, from:'18:00', to:'02:00'}, 5:{on:true, from:'18:00', to:'02:00'}, 6:{on:true, all:true}};
+const peakCfg = () => S.settings.peak || DEF_PEAK;
+function peakWindows(a, b){
+  const out = [], dsh = (+S.settings.dayStartHour || 0) * 60, cfg = peakCfg();
+  for (let d = addDays(bizDate(a), -1), last = bizDate(b); d <= last; d = addDays(d, 1)) {
+    const c = cfg[new Date(d + 'T00:00:00').getDay()]; if (!c || !c.on) continue;
+    const base = new Date(d + 'T00:00:00').getTime(); let s, e;
+    if (c.all) { s = dsh; e = dsh + 1440; }
+    else { s = hhmm2m(c.from); e = hhmm2m(c.to); if (s < dsh) s += 1440; if (e <= s) e += 1440; }
+    out.push([base + s * 60000, base + e * 60000]);
+  }
+  return out;
+}
+const isPeakAt = ts => peakWindows(ts, ts + 1).some(([s, e]) => ts >= s && ts < e);
+function priceSegs(t, segs){
+  const ms = segs.reduce((a, [s, e]) => a + (e - s), 0), mins = minsOf(ms);
+  const pk = segs.reduce((a, [s, e]) => a + peakWindows(s, e).reduce((x, [ps, pe]) => x + Math.max(0, Math.min(e, pe) - Math.max(s, ps)), 0), 0);
+  const peakMins = ms ? Math.min(mins, Math.round(mins * pk / ms)) : 0, offMins = mins - peakMins;
+  return {ms, mins, peakMins, offMins, amount:Math.round(peakMins * ppmPeakOf(t) + offMins * ppmOf(t))};
+}
+function chargeSegs(l, now){
+  if (!l.frameStart) return [];
+  const end = frameEnd(l, now); if (end <= l.frameStart) return [];
+  const ps = l.pauses || [];
+  if (!ps.length && +l.pausedMs) return [[Math.min(end, l.frameStart + +l.pausedMs), end]];
+  let segs = [[l.frameStart, end]];
+  ps.forEach(p => { segs = segs.flatMap(([s, e]) => { if (p.b <= s || p.a >= e) return [[s, e]]; const r = []; if (p.a > s) r.push([s, p.a]); if (p.b < e) r.push([p.b, e]); return r; }); });
+  return segs;
+}
+const canteenList = () => Object.entries(S.canteen || {}).map(([id, c]) => ({id, ...c})).sort((a, b) => { const ca = (a.cat || 'Other'), cb = (b.cat || 'Other'), ia = DEF_CCATS.indexOf(ca), ib = DEF_CCATS.indexOf(cb);
+  return ((ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib)) || ca.localeCompare(cb) || String(a.name).localeCompare(String(b.name)); });
+function liveOf(t){
+  if (!t) return null;
+  let l = t.live ? JSON.parse(JSON.stringify(t.live)) : null;
+  if (!l && t.status === 'running' && t.start) l = {start:t.start, frameStart:t.start, customer:t.customer || '', pausedMs:0};
+  if (!l) return null;
+  l.frames = Array.isArray(l.frames) ? l.frames.filter(Boolean) : Object.values(l.frames || {});
+  l.items = Array.isArray(l.items) ? l.items.filter(Boolean) : Object.values(l.items || {});
+  l.pauses = Array.isArray(l.pauses) ? l.pauses.filter(Boolean) : Object.values(l.pauses || {});
+  return l;
+}
+const frameEnd = (l, now) => Math.min(...[l.pausedAt, l.stopAt, now].filter(Boolean));
+const curFrameMs = (l, now) => chargeSegs(l, now).reduce((a, [s, e]) => a + (e - s), 0);
+function totals(t, l, now, lastName){
+  const frames = l.frames.slice();
+  if (l.frameStart) { const p = priceSegs(t, chargeSegs(l, now)); if (p.mins > 0) frames.push({name:lastName || '', mins:p.mins, peakMins:p.peakMins, offMins:p.offMins, amount:p.amount, from:l.frameStart, to:frameEnd(l, now), cur:true}); }
+  const game = frames.reduce((a, f) => a + (+f.amount || 0), 0);
+  const canteen = l.items.reduce((a, i) => a + (+i.price || 0) * (+i.qty || 1), 0);
+  const gameR = roundBill(game);
+  return {frames, game, gameR, round:gameR - game, canteen, total:gameR + canteen, mins:frames.reduce((a, f) => a + (+f.mins || 0), 0)};
+}
+const stateOf = l => !l ? 'free' : l.stopAt ? 'billing' : l.pausedAt ? 'paused' : l.frameStart ? 'running' : 'off';
+const saveLive = (id, l) => DB.update('tables/' + id, {status:!l ? 'free' : l.stopAt ? 'billing' : 'running', live:l || null, start:null, customer:null, startedBy:null});
+async function act(fn){ try { await fn(); } catch(e) { toast(e.message, 1); } }
+function namesDatalist(did, l){
+  const n = new Set(); if (l) { if (l.customer) n.add(l.customer); l.frames.forEach(f => f.name && n.add(f.name)); l.items.forEach(i => i.player && n.add(i.player)); }
+  return `<datalist id="${did}">${[...n].map(x => `<option value="${esc(x)}">`).join('')}</datalist>`;
+}
+function nextBooking(tid){
+  const now = DB.now(), today = bizDate(now);
+  return Object.values(S.bookings || {}).filter(b => b.status === 'approved' && b.tableId === tid && b.date === today && bookTs(b) + b.hours * 3600000 > now)
+    .sort((a, b) => bookTs(a) - bookTs(b))[0];
+}
+const recOf = r => +(r.received ?? r.amount) || 0;
+const stoWarn = () => isAdmin() && S.storagePct >= 0.8 ? `<div class="stowarn" style="margin-bottom:14px">⚠️ Database storage is ${Math.round(S.storagePct * 100)}% full. Contact Tech Solutions to clean old screenshots. <a href="#" onclick="setView('settings');return false">Details</a></div>` : '';
+function viewTables(){
+  const list = sortedTables();
+  if (!list.length) return `<div class="empty">No games yet.${isAdmin() ? ' Add games from <b>Settings</b>.' : ''}</div>`;
+  const ses = Object.values(S.sessions || {});
+  const run = list.filter(t => liveOf(t)).length;
+  const groups = CATS.map(c => ({c, list:list.filter(t => catOf(t) === c)})).filter(g => g.list.length);
+  return `${stoWarn()}<div class="stats">
+    <div class="stat"><span>In use</span><b>${run} / ${list.length}</b></div>
+    <div class="stat"><span>${CATS[0].emoji} Games sale today</span><b>${money(ses.reduce((a, s) => a + sv(s).g, 0))}</b></div>
+    <div class="stat"><span>🥤 Canteen sale today</span><b>${money(ses.reduce((a, s) => a + sv(s).c, 0))}</b></div>
+    <div class="stat"><span>📒 Khata pending</span><b>${money(khataOpen().reduce((a, k) => a + kBal(k), 0))}</b></div>
+    <div class="stat"><span>Pending bookings</span><b>${pendingCount()}</b></div></div>
+    <div class="toolbar"><div style="flex:1"></div><button class="btn sm" onclick="setView('canteen')">🥤 Canteen counter sale</button></div>
+    ${groups.map(g => `<div class="cathead"><span class="cico">${g.c.ico}</span>${esc(g.c.k)}<small>${g.list.filter(t => liveOf(t)).length} / ${g.list.length} in use</small></div>
+    <div class="grid">${g.list.map(tCard).join('')}</div>`).join('')}`;
+}
+function tCard(t){
+  const l = liveOf(t), st = stateOf(l), now = DB.now(), nb = nextBooking(t.id);
+  const pill = {free:['p-free','Available'], running:['p-run','In play'], paused:['p-pend','Paused'], off:['p-pend','Off'], billing:['p-pend','Billing']}[st];
+  let felt, btns = '', chips = ''; const C = catOf(t), W = C.word;
+  if (!l) {
+    felt = `${C.art}<div class="idle">Ready</div>`;
+    btns = `<button class="btn primary full" onclick="startTable('${t.id}')">Start</button>`;
+  } else {
+    const tt = totals(t, l, now), fno = l.frames.length + (l.frameStart ? 1 : 0);
+    const big = st === 'off' ? 'OFF' : fmtDur(curFrameMs(l, now));
+    felt = `<div class="timer">${big}</div><div class="bill">${money(tt.total)}</div>
+      <div class="meta">${st === 'paused' ? '⏸ Paused · ' : st === 'billing' ? 'Timer stopped · ' : ''}${st === 'off' ? 'Waiting for next ' + W.toLowerCase() : W + ' ' + fno}${l.customer ? ' · ' + esc(l.customer) : ''}${l.manualStart ? ' · ✎ from ' + fmtTime(l.start) : ''}</div>`;
+    const by = {}; l.frames.forEach(f => { const k = f.name || '—'; by[k] = (by[k] || 0) + (+f.amount || 0); });
+    if (l.booking) by['📅 ' + l.booking.name + (l.booking.advance ? ' · adv ' + money(l.booking.advance) : '')] = null;
+    chips = Object.keys(by).length || tt.canteen ? `<div class="chips">${Object.entries(by).map(([k, v]) => `<span>${esc(k)}${v == null ? '' : ' ' + money(v)}</span>`).join('')}${tt.canteen ? `<span>🥤 ${money(tt.canteen)}</span>` : ''}</div>` : '';
+    const stop = `<button class="btn danger full" onclick="stopTable('${t.id}')">Stop &amp; Bill</button>`;
+    const cant = `<button class="btn" onclick="canteenModal('${t.id}')">Canteen</button>`;
+    if (st === 'running') btns = `<div class="btnrow"><button class="btn" onclick="pauseTable('${t.id}')">Pause</button><button class="btn" onclick="offTable('${t.id}')">Off</button>${cant}</div>${stop}`;
+    else if (st === 'paused') btns = `<div class="btnrow two"><button class="btn primary" onclick="resumeTable('${t.id}')">Resume</button>${cant}</div>${stop}`;
+    else if (st === 'off') btns = `<div class="btnrow two"><button class="btn primary" onclick="onTable('${t.id}')">On (next ${W.toLowerCase()})</button>${cant}</div>${stop}`;
+    else btns = `<button class="btn gold full" onclick="billModal('${t.id}')">Continue billing</button>`;
+  }
+  return `<div class="tcard ${l ? 'run' : ''}">
+    <div class="thead"><div><div class="tname">${esc(t.name)}</div><div class="ttype">${nowRateTxt(t, now)}</div></div>
+    <span class="pill ${pill[0]}">${pill[1]}</span></div>
+    <div class="felt ${C.cls}" ${st === 'running' ? `data-live="${t.id}"` : ''}>${felt}</div>
+    ${chips}
+    ${nb ? `<div class="resv">Reserved ${hm12(nb.time)} · ${esc(nb.name)} (${nb.hours} hr)</div>` : ''}
+    ${btns}
+  </div>`;
+}
+function startTable(id){
+  const t = S.tables[id]; if (!t || liveOf(t)) return;
+  const today = bizDate(DB.now()), used = new Set(Object.values(S.tables || {}).map(x => x.live && x.live.booking && x.live.booking.id).filter(Boolean));
+  const bks = Object.entries(S.bookings || {}).map(([k, b]) => ({id:k, ...b})).filter(b => b.status === 'approved' && b.date === today && !b.usedIn && !used.has(b.id))
+    .sort((a, b) => (a.tableId === id ? 0 : 1) - (b.tableId === id ? 0 : 1) || tmin(a.time) - tmin(b.time));
+  const pre = bks.find(b => b.tableId === id);
+  openModal(`<h3>Start ${esc(t.name)}</h3>
+    ${bks.length ? `<label>Online booking<select id="m_bk"><option value="">No booking (walk-in)</option>${bks.map(b => `<option value="${b.id}" ${pre && pre.id === b.id ? 'selected' : ''}>${esc(b.name)} · ${hm12(b.time)} · ${esc(b.table)}${b.advance ? ' · Advance ' + money(b.advance.amount) : ''}</option>`).join('')}</select></label>` : ''}
+    <label>Customer name (optional)<input id="m_cust" placeholder="e.g. Ali" maxlength="30" value="${pre ? esc(pre.name) : ''}" autofocus></label>
+    <label>Start time<input type="time" id="m_time" value="${hmOf(DB.now())}"></label>
+    <p class="mute sm" style="margin:-6px 0 12px">Change only if the game started earlier (e.g. you were on a break).${isAdmin() ? '' : ' Max 3 hours back.'}</p>
+    <div class="mact"><button class="btn" onclick="closeModal()">Cancel</button><button class="btn primary" id="m_go">Start timer</button></div>`);
+  const hm0 = $('#m_time').value;
+  if ($('#m_bk')) $('#m_bk').onchange = () => { const b = S.bookings[$('#m_bk').value]; if (b) $('#m_cust').value = b.name; };
+  $('#m_go').onclick = async () => { const btn = $('#m_go'); const now = DB.now();
+    const bid = $('#m_bk') ? $('#m_bk').value : '', b = bid ? S.bookings[bid] : null;
+    let st = now; const hv = $('#m_time').value;
+    if (hv && hv !== hm0) { st = tsFromHM(hv, now); if (now - st < 60000) st = now;
+      else if (now - st > backLimit()) return toast(isAdmin() ? 'Start time is too far back' : 'Staff can go back max 3 hours. Ask admin.', 1); }
+    btn.disabled = true;
+    const lv = {start:st, frameStart:st, pausedMs:0, customer:$('#m_cust').value.trim(), by:S.role};
+    if (st !== now) lv.manualStart = true;
+    if (b) lv.booking = {id:bid, name:b.name, advance:b.advance ? +b.advance.amount || 0 : 0};
+    try { await saveLive(id, lv); closeModal(); toast(t.name + ' started' + (st !== now ? ' at ' + fmtTime(st) : '')); }
+    catch(e) { toast(e.message, 1); btn.disabled = false; } };
+}
+function pauseTable(id){ const l = liveOf(S.tables[id]); if (!l || l.pausedAt || !l.frameStart || l.stopAt) return; l.pausedAt = DB.now(); act(() => saveLive(id, l)); }
+function resumeTable(id){ const l = liveOf(S.tables[id]); if (!l || !l.pausedAt) return; const now = DB.now();
+  l.pauses.push({a:l.pausedAt, b:now}); l.pausedMs = (+l.pausedMs || 0) + now - l.pausedAt; delete l.pausedAt; act(() => saveLive(id, l)); }
+function onTable(id){ const l = liveOf(S.tables[id]); if (!l || l.frameStart || l.stopAt) return; l.frameStart = DB.now(); l.pausedMs = 0; l.pauses = []; delete l.pausedAt; act(() => saveLive(id, l)); }
+function offTable(id){
+  const t = S.tables[id], l = liveOf(t); if (!l || !l.frameStart || l.stopAt) return;
+  const end = l.pausedAt || DB.now(), pr = priceSegs(t, chargeSegs(l, end)), m = pr.mins, amt = pr.amount, W = wordOf(t);
+  openModal(`<h3>Off — ${esc(t.name)}</h3>
+    <div class="rows" style="margin-bottom:14px"><div><span>${W} time</span><b>${m} min</b></div>${splitRow(pr)}<div><span>${W} amount</span><b>${money(amt)}</b></div></div>
+    <label>Who pays this ${W.toLowerCase()}?*<input id="o_name" list="o_names" maxlength="30" autofocus>${namesDatalist('o_names', l)}</label>
+    <div class="mact"><button class="btn" onclick="closeModal()">Cancel</button><button class="btn primary" id="o_go">Off</button></div>`);
+  const go = async () => { const name = $('#o_name').value.trim(); if (!name) return toast('Enter a name', 1);
+    const l2 = liveOf(S.tables[id]); if (!l2 || !l2.frameStart) return closeModal();
+    l2.frames.push({name, mins:m, peakMins:pr.peakMins, offMins:pr.offMins, amount:amt, from:l2.frameStart, to:end}); delete l2.frameStart; delete l2.pausedAt; l2.pausedMs = 0; l2.pauses = [];
+    try { await saveLive(id, l2); closeModal(); toast(`${name}: ${money(amt)}`); } catch(e) { toast(e.message, 1); } };
+  $('#o_go').onclick = go; $('#o_name').onkeydown = e => { if (e.key === 'Enter') go(); };
+}
+const splitRow = p => p.peakMins && p.offMins ? `<div><span>Split</span><b>${p.offMins} min off-peak + ${p.peakMins} min peak</b></div>` : p.peakMins ? `<div><span>Rate</span><b>Peak</b></div>` : '';
+function payBlock(px, title){
+  px = px || 'p';
+  const inner = `<div class="row2"><label>Cash received<input id="${px}_cash" type="number" min="0" inputmode="numeric"></label>
+    <label>Online received<input id="${px}_onl" type="number" min="0" inputmode="numeric" value="0"></label></div>
+    <div class="mact" style="justify-content:flex-start;margin:-4px 0 12px"><button class="btn sm" type="button" id="${px}_allc">All cash</button><button class="btn sm" type="button" id="${px}_allo">All online</button></div>
+    <div class="rows" style="margin-bottom:12px"><div><span>Received</span><b id="${px}_rec"></b></div><div><span>Discount (auto)</span><b id="${px}_disc"></b></div></div>`;
+  return title ? `<div class="paybox"><h5><span>${title}</span><span id="${px}_due"></span></h5>${inner}</div>` : inner;
+}
+function wirePay(getTotal, px){
+  px = px || 'p'; const q = k => $('#' + px + '_' + k);
+  const upd = () => { const T = getTotal(), r = (+q('cash').value || 0) + (+q('onl').value || 0), d = T - r;
+    if (q('due')) q('due').textContent = 'Due ' + money(T);
+    q('rec').textContent = money(r); q('disc').textContent = d >= 0 ? money(d) : 'More than bill by ' + money(-d); q('disc').style.color = d < 0 ? 'var(--red)' : ''; };
+  const reset = () => { q('cash').value = getTotal(); q('onl').value = 0; upd(); };
+  q('cash').oninput = upd; q('onl').oninput = upd;
+  q('allc').onclick = reset; q('allo').onclick = () => { q('onl').value = getTotal(); q('cash').value = 0; upd(); };
+  reset();
+  const zero = () => { q('cash').value = 0; q('onl').value = 0; upd(); };
+  return {upd, reset, zero, get(multi){ const T = getTotal(), cash = +q('cash').value || 0, online = +q('onl').value || 0, received = cash + online;
+    if (cash < 0 || online < 0) throw new Error('Amount cannot be negative');
+    if (received > T) throw new Error('Received is more than the bill');
+    if (!multi && !isAdmin() && T > 0 && received === 0) throw new Error('Only admin can give a full discount');
+    return {cash, online, received, discount:T - received, method:cash && online ? 'Split' : online ? 'Online' : 'Cash'}; }};
+}
+/* game + canteen payments ko ek record mein jorna (gCash/gOnline = games, cCash/cOnline = canteen) */
+function mergePay(g, c){
+  g = g || {cash:0, online:0, received:0, discount:0}; c = c || {cash:0, online:0, received:0, discount:0};
+  const cash = g.cash + c.cash, online = g.online + c.online;
+  return {cash, online, received:cash + online, discount:g.discount + c.discount, method:cash && online ? 'Split' : online ? 'Online' : 'Cash',
+    gCash:g.cash, gOnline:g.online, gDisc:g.discount, cCash:c.cash, cOnline:c.online, cDisc:c.discount};
+}
+function brkTable(tt, l, W){
+  const w = (W || 'Frame').toLowerCase();
+  const by = {}, add = (n, k, v, m, pm) => { n = n || '—'; by[n] = by[n] || {g:0, c:0, m:0, f:0, p:0}; by[n][k] += v; if (m != null) { by[n].m += m; by[n].f++; by[n].p += pm || 0; } };
+  tt.frames.forEach(f => add(f.name, 'g', +f.amount || 0, +f.mins || 0, +f.peakMins || 0));
+  l.items.forEach(i => add(i.player, 'c', (+i.price || 0) * (+i.qty || 1)));
+  const rows = Object.entries(by); if (!rows.length) return '';
+  return `<div class="scroll" style="margin-bottom:12px"><table class="list"><thead><tr><th>Name</th><th class="num">Game</th><th class="num">Canteen</th><th class="num">Total</th></tr></thead><tbody>
+    ${rows.map(([n, x]) => `<tr><td>${esc(n)}${x.f ? `<div class="mute sm">${x.f} ${w}${x.f > 1 ? (w === 'match' ? 'es' : 's') : ''} · ${x.m} min${tt.special != null ? ' (special rate)' : x.p ? ` (${x.p === x.m ? 'peak' : x.p + ' peak'})` : ''}</div>` : ''}</td><td class="num">${money(x.g)}</td><td class="num">${money(x.c)}</td><td class="num"><b>${money(x.g + x.c)}</b></td></tr>`).join('')}
+    ${tt.round ? `<tr><td class="mute">Rounding</td><td class="num">${money(tt.round)}</td><td></td><td class="num">${money(tt.round)}</td></tr>` : ''}
+    </tbody></table></div>
+    ${l.items.length ? `<div class="mute sm" style="margin:-4px 0 12px">Canteen: ${l.items.map(i => `${i.qty}× ${esc(i.name)}`).join(', ')}</div>` : ''}`;
+}
+async function stopTable(id){
+  const l = liveOf(S.tables[id]); if (!l) return;
+  if (!l.stopAt) { l.stopAt = DB.now(); try { await saveLive(id, l); } catch(e) { return toast(e.message, 1); } }
+  billModal(id);
+}
+function billModal(id){
+  const t = S.tables[id], l0 = liveOf(t); if (!l0 || !l0.stopAt) return;
+  const l = l0, stop0 = l.stopAt;   /* stop0 = jab Stop dabaya; manual end is se peeche hi ho sakta hai */
+  const needName = !!l.frameStart && minsOf(curFrameMs(l, l.stopAt)) > 0;
+  const lastDef = l.frames.length ? l.frames[l.frames.length - 1].name : (l.customer || '');
+  const W = wordOf(t), hasCant = l.items.length > 0, hr = isHr(t);
+  const kNames = [...new Set(Object.values(S.khata || {}).map(k => k.name).filter(Boolean))];
+  openModal(`<h3>Bill — ${esc(t.name)}</h3>
+    <div class="rows" style="margin-bottom:12px"><div><span>Time</span><b>${fmtTime(l.start)}${l.manualStart ? '<span class="tag">manual</span>' : ''} – <input type="time" id="bl_end" class="inl" value="${hmOf(l.stopAt)}" title="Change end time"></b></div><div><span>Rate</span><b>${rateTxt(t)}</b></div></div>
+    <p class="mute sm" style="margin:-8px 0 12px">End time can be changed if the game finished earlier.${isAdmin() ? '' : ' Max 3 hours back.'}</p>
+    ${needName ? `<label>Last ${W.toLowerCase()} paid by<input id="bl_last" list="bl_names" value="${esc(lastDef)}" maxlength="30">${namesDatalist('bl_names', l)}</label>` : ''}
+    ${isAdmin() ? `<label>Special rate ${hr ? '/ hour' : '/ min'} (${CURRENCY}, optional)<input id="bl_sp" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Normal: ${esc(rateTxt(t))}"></label>` : ''}
+    <div id="bl_brk"></div>
+    ${l.booking && l.booking.advance ? `<div class="rows" style="margin-bottom:6px"><div><span>Total bill</span><b id="bl_tot"></b></div><div><span>Advance paid (${esc(l.booking.name)})</span><b>− ${money(l.booking.advance)}</b></div></div>
+      <div class="total"><span>To pay</span><b id="bl_due"></b></div>` : `<div class="total"><span>Total bill</span><b id="bl_tot"></b></div>`}
+    ${hasCant ? payBlock('pg', catOf(t).emoji + ' Game payment') + payBlock('pc', '🥤 Canteen payment') : payBlock('pg')}
+    <div id="bl_khbox" class="paybox" hidden><h5><span>📒 Pay later (Khata)</span></h5>
+      <div class="row2"><label>Customer name*<input id="kh_name" list="kh_names" maxlength="30"><datalist id="kh_names">${kNames.map(n => `<option value="${esc(n)}">`).join('')}</datalist></label>
+      <label>Phone (optional)<input id="kh_phone" inputmode="tel" maxlength="15" placeholder="03xx xxxxxxx"></label></div>
+      <p class="mute sm" style="margin:-4px 0 12px">Amount entered above as received is taken now. The rest goes to this customer's khata and the ${hr ? 'station' : 'table'} becomes free.</p>
+      <button class="btn gold full" id="kh_go" style="margin-bottom:12px">Save to Khata &amp; free ${hr ? 'station' : 'table'}</button></div>
+    <div class="mact">${isAdmin() ? `<button class="btn ghost sm" id="bl_void">Void (no charge)</button>` : ''}
+      <button class="btn" id="bl_back">Back (resume)</button><button class="btn" id="bl_kh">📒 Pay later</button><button class="btn primary" id="bl_pay">Payment received</button></div>`, true);
+  const adv = l.booking ? +l.booking.advance || 0 : 0;
+  const spPpm = () => { const e = $('#bl_sp'); if (!e || e.value === '') return null; return Math.max(0, +e.value || 0) / (hr ? 60 : 1); };
+  /* special rate ho to har frame/match ka amount usi rate se */
+  const calc = () => { const tt = totals(t, l, l.stopAt, needName ? $('#bl_last').value.trim() : ''), sp = spPpm();
+    if (sp == null) return tt;
+    tt.frames = tt.frames.map(f => ({...f, amount:Math.round((+f.mins || 0) * sp)}));
+    tt.game = tt.frames.reduce((a, f) => a + f.amount, 0); tt.gameR = roundBill(tt.game); tt.round = tt.gameR - tt.game; tt.total = tt.gameR + tt.canteen; tt.special = sp; return tt; };
+  const due = () => Math.max(0, calc().total - adv);
+  const gDue = () => { const tt = calc(); return Math.max(0, tt.gameR - adv); };
+  const cDue = () => { const tt = calc(); return Math.max(0, tt.canteen - Math.max(0, adv - tt.gameR)); };
+  const draw = () => { const tt = calc(); $('#bl_brk').innerHTML = brkTable(tt, l, W); $('#bl_tot').textContent = money(tt.total); if ($('#bl_due')) $('#bl_due').textContent = money(due()); };
+  draw();
+  const pg = wirePay(hasCant ? gDue : due, 'pg'), pc = hasCant ? wirePay(cDue, 'pc') : null;
+  let khMode = false;
+  const refresh = () => { draw(); if (khMode) { pg.zero(); if (pc) pc.zero(); } else { pg.reset(); if (pc) pc.reset(); } };
+  const pay = {get(){ const g = pg.get(!!pc), c = pc ? pc.get(true) : null, m = mergePay(g, c);
+    if (pc && !isAdmin() && due() > 0 && m.received === 0) throw new Error('Only admin can give a full discount'); return m; }};
+  if (needName) $('#bl_last').oninput = draw;
+  if ($('#bl_sp')) $('#bl_sp').oninput = refresh;
+  $('#bl_end').onchange = () => { const v = $('#bl_end').value; if (!v) return;
+    const ts = tsFromHM(v, stop0), last = Math.max(l.start, l.frameStart || 0, ...l.frames.map(f => +f.to || 0), ...l.pauses.map(p => +p.a || 0));
+    let err = '';
+    if (ts > stop0) err = 'End time cannot be after Stop was pressed';
+    else if (ts <= last) err = 'End time must be after ' + fmtTime(last);
+    else if (stop0 - ts > backLimit()) err = 'Staff can go back max 3 hours. Ask admin.';
+    if (err) { $('#bl_end').value = hmOf(l.stopAt); return toast(err, 1); }
+    l.stopAt = ts; l.manualEnd = ts !== stop0; refresh(); };
+  const record = (p, extra) => { const tt = calc(), o = {tableId:id, table:t.name, type:catOf(t).k, unit:t.unit || 'min', customer:l.customer || '', start:l.start, end:l.stopAt, minutes:tt.mins,
+      ppm:ppmOf(t), ppmPeak:ppmPeakOf(t), frames:tt.frames.map(({cur, ...f}) => f), items:l.items, game:tt.gameR, canteen:tt.canteen, bill:tt.total, advance:adv, due:Math.max(0, tt.total - adv),
+      bookingId:l.booking ? l.booking.id : '', ...p, amount:p.received, by:S.role, date:bizDate(l.start), ...(extra || {})};
+    if (tt.special != null) o.specialRate = tt.special;
+    if (l.manualStart) o.manualStart = true; if (l.manualEnd) o.manualEnd = true;
+    return o; };
+  const finish = async (rec, extraUp, msg) => { const key = DB.key(), up = {...(extraUp ? extraUp(key) : {})}; up['sessions/' + key] = rec;
+    if (l.booking && S.bookings[l.booking.id]) up[`bookings/${l.booking.id}/usedIn`] = key;
+    await DB.update('', up); await saveLive(id, null); closeModal(); toast(msg); };
+  $('#bl_back').onclick = async () => { const l2 = liveOf(S.tables[id]);
+    if (l2 && l2.stopAt) { const now = DB.now(); if (l2.frameStart && !l2.pausedAt) { l2.pauses.push({a:l2.stopAt, b:now}); l2.pausedMs = (+l2.pausedMs || 0) + now - l2.stopAt; } delete l2.stopAt; await act(() => saveLive(id, l2)); }
+    closeModal(); };
+  $('#bl_pay').onclick = async () => { let p; try { p = pay.get(); } catch(e) { return toast(e.message, 1); }
+    const btn = $('#bl_pay'); btn.disabled = true;
+    try { await finish(record(p), null, 'Saved ' + money(p.received)); } catch(e) { toast(e.message, 1); btn.disabled = false; } };
+  $('#bl_kh').onclick = () => { khMode = true; $('#bl_khbox').hidden = false; $('#bl_pay').hidden = true; $('#bl_kh').hidden = true;
+    ['pg','pc'].forEach(x => { const e = $('#' + x + '_disc'); if (e) e.parentElement.firstElementChild.textContent = '📒 To khata'; });
+    pg.zero(); if (pc) pc.zero(); const n = $('#kh_name'); n.value = (needName && $('#bl_last').value.trim()) || lastDef || ''; n.focus();
+    $('#bl_khbox').scrollIntoView({block:'nearest'}); };
+  $('#kh_go').onclick = async () => {
+    const name = $('#kh_name').value.trim(), phone = $('#kh_phone').value.trim(); if (!name) return toast('Enter customer name', 1);
+    let g, c; try { g = pg.get(true); c = pc ? pc.get(true) : null; } catch(e) { return toast(e.message, 1); }
+    const m = mergePay(g, c), gK = (pc ? gDue() : due()) - g.received, cK = pc ? cDue() - c.received : 0, K = gK + cK;
+    if (K <= 0) return toast('Nothing left for khata — use Payment received', 1);
+    const btn = $('#kh_go'); btn.disabled = true; const kid = DB.key(), tt = calc();
+    const rec = record({...m, discount:0, gDisc:0, cDisc:0}, {customer:name, khata:K, gKhata:gK, cKhata:cK, khataId:kid});
+    try { await finish(rec, key => ({['khata/' + kid]:{name, phone, table:t.name, cat:catOf(t).k, sessionId:key, date:bizDate(l.start), at:DB.now(), by:S.role,
+        bill:tt.total, paidNow:m.received, amount:K, gDue:gK, cDue:cK, paid:0, gPaid:0, cPaid:0, status:'open'}}), `${name}: ${money(K)} added to khata`); }
+    catch(e) { toast(e.message, 1); btn.disabled = false; } };
+  if ($('#bl_void')) $('#bl_void').onclick = async () => { if (confirm('Clear this table without saving a sale?')) { await act(() => saveLive(id, null)); closeModal(); toast('Table cleared'); } };
+}
+/* ---------------- canteen (tiles POS) ---------------- */
+const CEMO = ['🥤','🧃','💧','🥛','🧋','☕','🍵','🍋','🍟','🍪','🍫','🍬','🍿','🥜','🥪','🍔','🌯','🍕','🍗','🥟','🍜','🍩','🍰','🍦','🍎','🚬','🧊','🍽️'];
+const DEF_CCATS = ['Drinks','Tea & Coffee','Snacks','Food','Other'];
+const ccatOf = c => (c && c.cat) || 'Other';
+const hueOf = s => [...String(s)].reduce((a, ch) => (a * 31 + ch.charCodeAt(0)) % 360, 17);
+const cposHTML = px => `<div class="cfil" id="${px}_fil"></div><input id="${px}_q" class="csearch" placeholder="🔍 Search item…" autocomplete="off"><div class="ctiles" id="${px}_tiles"></div>`;
+const cartHTML = px => `<div id="${px}_cart"></div><div class="total"><span>Total</span><b id="${px}_tot">${money(0)}</b></div>`;
+/* tiles + cart ko jorna. cart = {itemId: qty} (bahar se diya jata hai taake re-render par na mitay) */
+function wireCPOS(px, cart, onChange){
+  const list = canteenList(), st = {cat:'All', q:''};
+  const cats = ['All', ...DEF_CCATS.filter(c => list.some(i => ccatOf(i) === c)), ...[...new Set(list.map(ccatOf))].filter(c => !DEF_CCATS.includes(c))];
+  Object.keys(cart).forEach(k => { if (!list.some(i => i.id === k)) delete cart[k]; });
+  const total = () => list.reduce((a, c) => a + (cart[c.id] || 0) * (+c.price || 0), 0);
+  const count = () => Object.values(cart).reduce((a, n) => a + n, 0);
+  const drawT = () => { const q = st.q.toLowerCase(), L = list.filter(c => (st.cat === 'All' || ccatOf(c) === st.cat) && (!q || String(c.name).toLowerCase().includes(q)));
+    $('#' + px + '_tiles').innerHTML = L.length ? L.map(c => `<button type="button" class="ctile ${cart[c.id] ? 'sel' : ''}" data-c="${c.id}" style="--h:${hueOf(ccatOf(c))}">
+      ${cart[c.id] ? `<span class="qb">${cart[c.id]}</span>` : ''}<span class="em">${esc(c.emoji || '🍽️')}</span><span class="nm">${esc(c.name)}</span><span class="pr">${money(c.price)}</span></button>`).join('')
+      : `<div class="cempty" style="grid-column:1/-1">No items found</div>`; };
+  const drawC = () => { const L = list.filter(c => cart[c.id]);
+    $('#' + px + '_cart').innerHTML = L.length ? L.map(c => `<div class="cline"><span class="n">${esc(c.emoji || '')} ${esc(c.name)}<small>${money(c.price)} × ${cart[c.id]} = ${money(c.price * cart[c.id])}</small></span>
+      <span class="qty"><button type="button" class="btn sm" data-d="-1" data-c="${c.id}">−</button><b>${cart[c.id]}</b><button type="button" class="btn sm" data-d="1" data-c="${c.id}">+</button></span></div>`).join('')
+      : `<div class="cempty">Tap items to add</div>`;
+    $('#' + px + '_tot').textContent = money(total()); };
+  const all = () => { drawT(); drawC(); if (onChange) onChange(); };
+  $('#' + px + '_fil').innerHTML = cats.length > 2 ? cats.map(c => `<button type="button" data-k="${esc(c)}" class="${c === st.cat ? 'on' : ''}">${esc(c)}</button>`).join('') : '';
+  $('#' + px + '_fil').onclick = e => { const b = e.target.closest('[data-k]'); if (!b) return; st.cat = b.dataset.k;
+    document.querySelectorAll('#' + px + '_fil button').forEach(x => x.classList.toggle('on', x === b)); drawT(); };
+  $('#' + px + '_q').oninput = e => { st.q = e.target.value.trim(); drawT(); };
+  $('#' + px + '_tiles').onclick = e => { const b = e.target.closest('[data-c]'); if (!b) return; cart[b.dataset.c] = (cart[b.dataset.c] || 0) + 1; all(); };
+  $('#' + px + '_cart').onclick = e => { const b = e.target.closest('[data-d]'); if (!b) return; const k = b.dataset.c; cart[k] = Math.max(0, (cart[k] || 0) + +b.dataset.d); if (!cart[k]) delete cart[k]; all(); };
+  all();
+  return {total, count, sel:() => list.filter(c => cart[c.id]).map(c => ({name:c.name, price:+c.price || 0, qty:cart[c.id]})), clear(){ Object.keys(cart).forEach(k => delete cart[k]); all(); }};
+}
+/* table par canteen add karna (modal). Bina id ke → Canteen tab */
+function canteenModal(id){
+  if (!id) return setView('canteen');
+  const list = canteenList(); if (!list.length) return toast(isAdmin() ? 'Add canteen items in Settings first' : 'No canteen items set up yet', 1);
+  const t = S.tables[id], l = liveOf(t); if (!l) return;
+  const cart = {};
+  const o = openModal(`<h3>Canteen — ${esc(t.name)}</h3>
+    <div class="cpos"><div>${cposHTML('cm')}</div>
+    <div class="ccart">
+      ${l.items.length ? `<div class="added"><div class="mute sm">Already added</div>${l.items.map((i, k) => `<div class="citem"><span>${i.qty}× ${esc(i.name)}${i.player ? ` <span class="mute sm">· ${esc(i.player)}</span>` : ''}</span><span>${money(i.price * i.qty)} <button class="btn sm ghost" onclick="rmItem('${id}',${k})">✕</button></span></div>`).join('')}</div>` : ''}
+      <h4 style="margin-bottom:4px">New items</h4>${cartHTML('cm')}
+      <label>Player name (optional)<input id="c_player" list="c_names" maxlength="30">${namesDatalist('c_names', l)}</label>
+      <div class="mact"><button class="btn" onclick="closeModal()">Cancel</button><button class="btn primary" id="c_go">Add to ${isHr(t) ? 'station' : 'table'}</button></div></div></div>`);
+  o.querySelector('.modal').classList.add('wide');
+  const pos = wireCPOS('cm', cart);
+  $('#c_go').onclick = async () => { const sel = pos.sel(); if (!sel.length) return toast('Select at least one item', 1);
+    const l2 = liveOf(S.tables[id]); if (!l2) return closeModal(); const pl = $('#c_player').value.trim();
+    sel.forEach(s => { if (pl) s.player = pl; l2.items.push(s); });
+    try { await saveLive(id, l2); closeModal(); toast('Added ' + money(pos.total())); } catch(e) { toast(e.message, 1); } };
+}
+async function rmItem(id, k){ const l = liveOf(S.tables[id]); if (!l) return; l.items.splice(k, 1); try { await saveLive(id, l); canteenModal(id); } catch(e) { toast(e.message, 1); } }
+function viewCanteen(){
+  if (!canteenList().length) return `<div class="empty">No canteen items yet.${isAdmin() ? ' Add items from <b>Settings → Canteen items</b>.' : ''}</div>`;
+  return `<div id="cToday"></div>
+    <div class="cpos"><div class="card">${cposHTML('cp')}</div>
+    <div class="card ccart" id="cpCart"><div class="cardhead"><h4>🥤 Counter sale</h4><button class="btn sm ghost" id="cp_clear">Clear</button></div>${cartHTML('cp')}
+      ${payBlock('cpp')}<button class="btn primary full" id="cp_go">Payment received</button></div></div>
+    <div class="cbar" id="cp_bar" onclick="document.getElementById('cpCart').scrollIntoView({behavior:'smooth'})"><span id="cp_barn">0 items</span><span id="cp_bart">${money(0)} →</span></div>
+    <div class="card scroll" id="cList"></div>`;
+}
+function wireCanteenTab(){
+  if (!$('#cp_tiles')) return;
+  let pay = null, pos = null;
+  pos = wireCPOS('cp', S.ccart, () => { if (pay) pay.reset(); const n = pos ? pos.count() : 0;
+    if ($('#cp_barn')) { $('#cp_barn').textContent = n + ' item' + (n === 1 ? '' : 's'); $('#cp_bart').textContent = money(pos ? pos.total() : 0) + ' →'; $('#cp_bar').style.visibility = n ? 'visible' : 'hidden'; } });
+  pay = wirePay(() => pos.total(), 'cpp'); pay.reset();
+  const n0 = pos.count(); $('#cp_barn').textContent = n0 + ' item' + (n0 === 1 ? '' : 's'); $('#cp_bart').textContent = money(pos.total()) + ' →'; $('#cp_bar').style.visibility = n0 ? 'visible' : 'hidden';
+  $('#cp_clear').onclick = () => pos.clear();
+  $('#cp_go').onclick = async () => { const sel = pos.sel(); if (!sel.length) return toast('Select at least one item', 1);
+    let p; try { p = pay.get(); } catch(e) { return toast(e.message, 1); }
+    const btn = $('#cp_go'); btn.disabled = true; const now = DB.now(), tot = pos.total();
+    try { await DB.push('sessions', {tableId:'', table:'Canteen', type:'Canteen', customer:'', start:now, end:now, minutes:0, items:sel, game:0, canteen:tot, bill:tot,
+        ...mergePay(null, p), amount:p.received, by:S.role, date:bizDate(now)}); pos.clear(); toast('Saved ' + money(p.received)); }
+    catch(e) { toast(e.message, 1); } btn.disabled = false; };
+  drawCanteenToday();
+}
+function drawCanteenToday(){
+  const a = $('#cToday'), b = $('#cList'); if (!a || !b) return;
+  const rows = Object.values(S.sessions || {}), X = rows.map(r => ({r, x:sv(r)})), sum = k => X.reduce((s, o) => s + o.x[k], 0);
+  const L = rows.filter(r => itemsOf(r).length).sort((p, q) => q.end - p.end), qty = L.reduce((s, r) => s + itemsOf(r).reduce((x, i) => x + (+i.qty || 1), 0), 0);
+  a.innerHTML = `<div class="stats"><div class="stat"><span>🥤 Canteen sale today</span><b>${money(sum('c'))}</b></div>
+    <div class="stat"><span>Cash</span><b>${money(sum('cc'))}</b></div><div class="stat"><span>Online</span><b>${money(sum('co'))}</b></div>
+    <div class="stat"><span>Items sold</span><b>${qty}</b></div><div class="stat"><span>${CATS[0].emoji} Games sale today</span><b>${money(sum('g'))}</b></div></div>`;
+  b.innerHTML = `<h4>Today's canteen entries</h4>${L.length ? `<table class="list"><thead><tr><th>Time</th><th>Where</th><th>Items</th><th class="num">Amount</th></tr></thead><tbody>
+    ${L.map(r => `<tr><td>${fmtTime(r.end)}</td><td>${r.tableId ? esc(r.table) : 'Counter'}</td><td>${esc(itemsOf(r).map(i => `${i.qty}× ${i.name}`).join(', '))}</td><td class="num">${money(r.canteen)}</td></tr>`).join('')}</tbody></table>`
+    : `<div class="empty" style="padding:16px">No canteen sales yet today.</div>`}`;
+}
+
+/* ---------------- khata (customer credit) ----------------
+   khata/{id} = {name, phone, table, cat, sessionId, date, at, by, amount, gDue, cDue, paid, gPaid, cPaid, status:'open'|'paid'|'writeoff', payments:{}} */
+const kBal = k => Math.max(0, (+k.amount || 0) - (+k.paid || 0) - (+k.writtenOff || 0));
+const khataOpen = () => Object.entries(S.khata || {}).map(([id, k]) => ({id, ...k})).filter(k => k.status === 'open' && kBal(k) > 0);
+const kKey = k => String(k.name || '').trim().toLowerCase() + '|' + String(k.phone || '').replace(/\D/g, '');
+function viewKhata(){
+  S.ktab = S.ktab || 'open'; const q = (S.kq || '').toLowerCase();
+  const all = Object.entries(S.khata || {}).map(([id, k]) => ({id, ...k}));
+  const match = k => !q || String(k.name).toLowerCase().includes(q) || String(k.phone || '').includes(q);
+  const open = khataOpen(), grp = {};
+  open.filter(match).forEach(k => { const g = grp[kKey(k)] = grp[kKey(k)] || {name:k.name, phone:k.phone, list:[]}; if (k.phone) g.phone = k.phone; g.list.push(k); });
+  const G = Object.values(grp).map(g => ({...g, bal:g.list.reduce((a, k) => a + kBal(k), 0)})).sort((a, b) => b.bal - a.bal);
+  const head = `<div class="stats"><div class="stat"><span>📒 Total pending</span><b>${money(open.reduce((a, k) => a + kBal(k), 0))}</b></div>
+    <div class="stat"><span>Customers</span><b>${new Set(open.map(kKey)).size}</b></div><div class="stat"><span>Open bills</span><b>${open.length}</b></div></div>
+    <div class="toolbar"><div class="seg">${[['open','Pending'],['done','Settled']].map(([k, l]) => `<button class="${S.ktab === k ? 'on' : ''}" onclick="S.ktab='${k}';renderView()">${l}</button>`).join('')}</div>
+    <input id="k_q" placeholder="Search name / phone" value="${esc(S.kq || '')}" oninput="S.kq=this.value;clearTimeout(window._kq);window._kq=setTimeout(()=>{renderView();const e=$('#k_q');if(e){e.focus();e.setSelectionRange(e.value.length,e.value.length);}},350)"></div>`;
+  if (S.ktab === 'done') {
+    const D = all.filter(k => k.status !== 'open' || kBal(k) <= 0).filter(match).sort((a, b) => (b.closedAt || b.at || 0) - (a.closedAt || a.at || 0)).slice(0, 100);
+    return head + (D.length ? `<div class="card scroll"><table class="list"><thead><tr><th>Date</th><th>Customer</th><th>Game</th><th class="num">Khata</th><th class="num">Paid</th><th class="num">Written off</th><th>Status</th>${isAdmin() ? '<th></th>' : ''}</tr></thead><tbody>
+      ${D.map(k => `<tr><td>${prettyDate(k.date)}</td><td>${esc(k.name)}${k.phone ? `<div class="mute sm">${esc(k.phone)}</div>` : ''}</td><td>${esc(k.table)}</td><td class="num">${money(k.amount)}</td><td class="num">${money(k.paid)}</td>
+        <td class="num">${k.writtenOff ? money(k.writtenOff) : '—'}</td><td>${k.status === 'writeoff' ? 'Written off' : 'Paid'}</td>${isAdmin() ? `<td><button class="btn sm ghost" onclick="delKhata('${k.id}')">✕</button></td>` : ''}</tr>`).join('')}</tbody></table></div>`
+      : `<div class="empty">No settled khata yet.</div>`);
+  }
+  if (!G.length) return head + `<div class="empty">${q ? 'No match.' : 'No pending khata. Use “📒 Pay later” on a bill to add one.'}</div>`;
+  return head + `<div class="grid">${G.map(g => `<div class="card kcard"><div class="khead"><div><div class="tname">${esc(g.name)}</div>
+      ${g.phone ? `<a class="mute sm" href="${waLink(g.phone, `Assalam o Alaikum ${g.name}, ${S.settings.clubName} mein aap ka ${money(g.bal)} baqi hai. Shukriya!`)}" target="_blank" rel="noopener">💬 ${esc(g.phone)}</a>` : '<span class="mute sm">No phone</span>'}</div>
+      <div style="text-align:right"><div class="mute sm">Balance</div><div class="kbal">${money(g.bal)}</div></div></div>
+      ${g.list.sort((a, b) => (a.at || 0) - (b.at || 0)).map(k => `<div class="cline"><span class="n">${esc(k.table)} · ${prettyDate(k.date)}<small>Khata ${money(k.amount)}${+k.paid ? ' · paid ' + money(k.paid) : ''}${k.by ? ' · by ' + esc(k.by) : ''}</small></span>
+        <b>${money(kBal(k))}</b><button class="btn sm primary" onclick="khataPayModal('${k.id}')">Receive</button>${isAdmin() ? `<button class="btn sm ghost" title="Write off" onclick="khataWriteOff('${k.id}')">✕</button>` : ''}</div>`).join('')}
+    </div>`).join('')}</div>`;
+}
+function khataPayModal(kid){
+  const k = (S.khata || {})[kid]; if (!k) return; const bal = kBal(k);
+  const gRem = Math.max(0, (+k.gDue || 0) - (+k.gPaid || 0)), cRem = Math.max(0, bal - gRem);
+  openModal(`<h3>Receive khata — ${esc(k.name)}</h3>
+    <div class="rows" style="margin-bottom:12px"><div><span>${esc(k.table)} · ${prettyDate(k.date)}</span><b>${money(k.amount)}</b></div>${+k.paid ? `<div><span>Already paid</span><b>${money(k.paid)}</b></div>` : ''}
+      ${cRem ? `<div><span>Game part</span><b>${money(gRem)}</b></div><div><span>Canteen part</span><b>${money(cRem)}</b></div>` : ''}</div>
+    <div class="total"><span>Balance</span><b>${money(bal)}</b></div>
+    ${payBlock('kp')}<p class="mute sm" style="margin:-6px 0 12px">Less than the balance? The rest stays in khata.</p>
+    <div class="mact"><button class="btn" onclick="closeModal()">Cancel</button><button class="btn primary" id="kp_go">Payment received</button></div>`);
+  const pay = wirePay(() => bal, 'kp'); $('#kp_disc').parentElement.firstElementChild.textContent = 'Remaining in khata';
+  $('#kp_go').onclick = async () => { let p; try { p = pay.get(true); } catch(e) { return toast(e.message, 1); }
+    if (p.received <= 0) return toast('Enter amount received', 1);
+    const btn = $('#kp_go'); btn.disabled = true;
+    const k2 = (S.khata || {})[kid] || k, amt = p.received, gR = Math.max(0, (+k2.gDue || 0) - (+k2.gPaid || 0));
+    /* pehle game ka hissa, phir canteen */
+    const gPart = Math.min(amt, gR), cPart = amt - gPart, gCash = Math.min(p.cash, gPart), gOnline = gPart - gCash, cCash = p.cash - gCash, cOnline = p.online - gOnline;
+    const now = DB.now(), paid = (+k2.paid || 0) + amt, done = (+k2.amount || 0) - paid - (+k2.writtenOff || 0) <= 0, pid = DB.key(), sid = DB.key();
+    const up = {[`khata/${kid}/paid`]:paid, [`khata/${kid}/gPaid`]:(+k2.gPaid || 0) + gPart, [`khata/${kid}/cPaid`]:(+k2.cPaid || 0) + cPart,
+      [`khata/${kid}/payments/${pid}`]:{at:now, date:bizDate(now), cash:p.cash, online:p.online, by:S.role, sessionId:sid},
+      [`sessions/${sid}`]:{tableId:'', table:'Khata · ' + k2.name, type:'KhataPay', cat:k2.cat || '', customer:k2.name, khataId:kid, start:now, end:now, minutes:0, game:0, canteen:0, bill:amt,
+        discount:0, cash:p.cash, online:p.online, gCash, gOnline, gDisc:0, cCash, cOnline, cDisc:0, received:amt, amount:amt, method:p.method, by:S.role, date:bizDate(now)}};
+    if (done) { up[`khata/${kid}/status`] = 'paid'; up[`khata/${kid}/closedAt`] = now; }
+    try { await DB.update('', up); closeModal(); toast(`Received ${money(amt)} from ${k2.name}`); } catch(e) { toast(e.message, 1); btn.disabled = false; } };
+}
+async function khataWriteOff(kid){
+  if (!isAdmin()) return; const k = (S.khata || {})[kid]; if (!k) return; const bal = kBal(k);
+  if (!confirm(`Write off ${money(bal)} for ${k.name}? This money will not be collected.`)) return;
+  try { await DB.update('khata/' + kid, {writtenOff:(+k.writtenOff || 0) + bal, status:'writeoff', closedAt:DB.now()}); toast('Written off'); } catch(e) { toast(e.message, 1); }
+}
+async function delKhata(kid){ if (!isAdmin() || !confirm('Delete this khata record? (Payments already received stay in sales.)')) return;
+  try { await DB.remove('khata/' + kid); toast('Deleted'); } catch(e) { toast(e.message, 1); } }
+
+/* ---------------- bookings (staff side) ---------------- */
+const whenKey = b => b.date + pad(tmin(b.time)).padStart(5, '0');
+function viewBookings(){
+  const today = bizDate(DB.now());
+  const all = Object.entries(S.bookings || {}).map(([id, b]) => ({id, ...b}));
+  const up = b => b.status === 'approved' && b.date >= today && !b.usedIn;
+  const L = {
+    pending: all.filter(b => b.status === 'pending').sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0)),
+    upcoming: all.filter(up).sort((a, b) => whenKey(a).localeCompare(whenKey(b))),
+    past: all.filter(b => b.status !== 'pending' && !up(b)).sort((a, b) => whenKey(b).localeCompare(whenKey(a)))
+  };
+  const t = S.btab;
+  return `<div class="toolbar"><div class="seg">${['pending','upcoming','past'].map(k => `<button class="${t === k ? 'on' : ''}" onclick="S.btab='${k}';renderView()">${cap(k)} (${L[k].length})</button>`).join('')}</div>
+    <div style="flex:1"></div><button class="btn sm" onclick="copyText(bookUrl())">Copy booking link</button></div>
+    ${L[t].length ? `<div class="blist">${L[t].map(bCard).join('')}</div>` : `<div class="empty">${t === 'pending' ? 'No pending requests.' : 'Nothing here.'}</div>`}`;
+}
+function bCard(b){
+  const st = b.usedIn ? ['p-ok','Played'] : ({pending:['p-pend','Pending'], approved:['p-ok','Approved'], rejected:['p-no','Rejected'], cancelled:['p-no','Cancelled']}[b.status] || ['p-pend', b.status]);
+  const canRefund = isAdmin() && b.advance && +b.advance.amount > 0 && !b.refund && !b.usedIn;
+  return `<div class="bcard">
+    <div class="thead"><div><div class="tname">${esc(b.name)}</div><a class="ttype" href="tel:${esc(b.phone)}">${esc(b.phone)}</a></div><span class="pill ${st[0]}">${st[1]}</span></div>
+    <div class="rows"><div><span>Date</span><b>${prettyDate(b.date)}</b></div><div><span>Time</span><b>${hm12(b.time)} · ${b.hours} hr</b></div>
+    <div><span>Game</span><b>${esc(b.table)}</b></div><div><span>Amount</span><b>${money(b.amount)}</b></div>
+    ${b.advance ? `<div><span>Advance</span><b>${money(b.advance.amount)} · ${esc(b.advance.method)}</b></div>` : ''}
+    ${b.refund ? `<div><span>Refunded</span><b style="color:var(--red)">${money(b.refund.amount)} · ${esc(b.refund.method)}</b></div>` : ''}</div>
+    ${b.note ? `<div class="note">“${esc(b.note)}”</div>` : ''}
+    <div class="mact">${b.hasShot ? `<button class="btn sm" onclick="viewShot('${b.id}')">Payment proof</button>` : `<span class="mute sm">${b.shotDeleted ? 'Screenshot deleted' : 'No screenshot'}</span>`}
+      <div style="flex:1"></div>
+      ${isAdmin() ? `<button class="btn sm ghost" onclick="delBooking('${b.id}')">Delete</button>` : ''}
+      ${canRefund ? `<button class="btn sm danger" onclick="refundModal('${b.id}')">Refund</button>` : ''}
+      ${b.status === 'pending' ? `<button class="btn sm danger" onclick="decide('${b.id}','rejected')">Reject</button><button class="btn sm primary" onclick="decide('${b.id}','approved')">Approve</button>`
+        : `<button class="btn sm" onclick="waModal('${b.id}')">WhatsApp</button>`}</div></div>`;
+}
+function findClash(id){
+  const b = S.bookings[id];
+  return Object.entries(S.bookings || {}).map(([k, x]) => ({id:k, ...x})).find(x => x.id !== id && x.status === 'approved' && x.date === b.date
+    && x.tableId === b.tableId && overlap(tmin(x.time), x.hours, tmin(b.time), b.hours));
+}
+async function decide(id, st){
+  const b = S.bookings[id]; if (!b) return;
+  if (st === 'approved') return approveModal(id);
+  if (!confirm('Reject this booking?')) return;
+  try { await DB.update('', {[`bookings/${id}/status`]:'rejected', [`bookings/${id}/handledBy`]:S.role, [`slots/${b.date}/${id}`]:null}); waModal(id, 'rejected'); }
+  catch(e) { toast(e.message, 1); }
+}
+function moneyEntry(o){ const now = DB.now(), amt = o.amount;
+  const cash = o.method === 'Cash' ? amt : 0, online = o.method === 'Cash' ? 0 : amt;
+  return {tableId:'', table:o.label, type:o.type, cat:o.cat || '', customer:o.name, bookingId:o.bookingId, start:now, end:now, minutes:0, game:0, canteen:0, bill:amt, discount:0,
+    cash, online, gCash:cash, gOnline:online, gDisc:0, cCash:0, cOnline:0, cDisc:0, received:amt, amount:amt, method:o.method, by:S.role, date:bizDate(now)}; }
+function approveModal(id){
+  const b = S.bookings[id]; if (!b) return; const c = findClash(id);
+  openModal(`<h3>Approve booking</h3>
+    <div class="rows" style="margin-bottom:12px"><div><span>Customer</span><b>${esc(b.name)}</b></div><div><span>When</span><b>${prettyDate(b.date)} · ${hm12(b.time)} · ${b.hours} hr</b></div>
+      <div><span>Game</span><b>${esc(b.table)}</b></div><div><span>Booking amount</span><b>${money(b.amount)}</b></div></div>
+    ${c ? `<div class="resv" style="margin-bottom:12px">⚠ ${esc(c.table)} is already booked for ${esc(c.name)} at ${hm12(c.time)} on this date.</div>` : ''}
+    ${b.hasShot ? `<button class="btn sm" style="margin-bottom:12px" onclick="viewShot('${id}')">View payment proof</button>` : ''}
+    <div class="row2"><label>Advance received<input id="ad_amt" type="number" min="0" inputmode="numeric" value="${esc(b.amount)}"></label>
+      <label>Received in<select id="ad_m"><option>Online</option><option>Cash</option></select></label></div>
+    <p class="mute sm" style="margin:-4px 0 12px">Added to today's sales, and deducted from the bill when they play. Enter 0 if no advance.</p>
+    <div class="mact"><button class="btn" onclick="closeModal()">Cancel</button><button class="btn primary" id="ad_go">Approve</button></div>`);
+  $('#ad_go').onclick = async () => {
+    const amt = +$('#ad_amt').value || 0, method = $('#ad_m').value; if (amt < 0) return toast('Invalid amount', 1);
+    const btn = $('#ad_go'); btn.disabled = true; const up = {};
+    up[`bookings/${id}/status`] = 'approved'; up[`bookings/${id}/handledBy`] = S.role;
+    up[`slots/${b.date}/${id}`] = {tableId:b.tableId, time:b.time, hours:b.hours};
+    if (amt > 0) { const key = DB.key(); up['sessions/' + key] = moneyEntry({label:'Booking advance', type:'Advance', cat:catOf(b).k, name:b.name, bookingId:id, amount:amt, method});
+      up[`bookings/${id}/advance`] = {amount:amt, method, at:DB.now(), by:S.role, sid:key}; }
+    try { await DB.update('', up); closeModal(); waModal(id, 'approved'); } catch(e) { toast(e.message, 1); btn.disabled = false; }
+  };
+}
+function refundModal(id){
+  const b = S.bookings[id]; if (!b || !b.advance || !isAdmin()) return;
+  openModal(`<h3>Refund — ${esc(b.name)}</h3>
+    <div class="rows" style="margin-bottom:12px"><div><span>Booking</span><b>${prettyDate(b.date)} · ${hm12(b.time)} · ${esc(b.table)}</b></div><div><span>Advance received</span><b>${money(b.advance.amount)} · ${esc(b.advance.method)}</b></div></div>
+    <div class="row2"><label>Refund amount<input id="rf_amt" type="number" min="1" max="${esc(b.advance.amount)}" inputmode="numeric" value="${esc(b.advance.amount)}"></label>
+      <label>Refund from<select id="rf_m"><option ${b.advance.method !== 'Cash' ? 'selected' : ''}>Online</option><option ${b.advance.method === 'Cash' ? 'selected' : ''}>Cash</option></select></label></div>
+    <p class="mute sm" style="margin:-4px 0 12px">The booking will be cancelled and the refund will be subtracted from today's sales.</p>
+    <div class="mact"><button class="btn" onclick="closeModal()">Cancel</button><button class="btn danger" id="rf_go">Refund &amp; cancel booking</button></div>`);
+  $('#rf_go').onclick = async () => {
+    const amt = +$('#rf_amt').value || 0, method = $('#rf_m').value;
+    if (amt <= 0 || amt > +b.advance.amount) return toast('Refund must be between 1 and ' + money(b.advance.amount), 1);
+    const btn = $('#rf_go'); btn.disabled = true; const key = DB.key(), up = {};
+    up['sessions/' + key] = moneyEntry({label:'Booking refund', type:'Refund', cat:catOf(b).k, name:b.name, bookingId:id, amount:-amt, method});
+    up[`bookings/${id}/refund`] = {amount:amt, method, at:DB.now(), by:S.role, sid:key}; up[`bookings/${id}/status`] = 'cancelled'; up[`slots/${b.date}/${id}`] = null;
+    try { await DB.update('', up); closeModal(); waModal(id, 'cancelled'); } catch(e) { toast(e.message, 1); btn.disabled = false; }
+  };
+}
+const msgDate = s => prettyDate(s).replace(',', '');
+function waMsg(b, st){
+  const c = S.settings.clubName, adv = b.advance ? +b.advance.amount || 0 : 0;
+  if (st === 'approved') return `Assalam o Alaikum ${b.name}! 😎\nYour booking at *${c}* is CONFIRMED.\n\n📅 ${msgDate(b.date)}\n⏲️ ${hm12(b.time)} (${b.hours} hr)\n${catOf(b).emoji} ${b.table}\n💶 ${money(b.amount)}${adv && adv !== +b.amount ? `\n✅ Advance received: ${money(adv)}` : ''}\n\n- Please arrive 10 minutes early. See you!`;
+  if (st === 'rejected') return `Assalam o Alaikum ${b.name} 🙏\nSorry, we could not confirm your booking at *${c}* for ${msgDate(b.date)}, ${hm12(b.time)}.\n\n- Please contact us to choose another slot.`;
+  if (st === 'cancelled') return `Assalam o Alaikum ${b.name} 🙏\nYour booking at *${c}* for ${msgDate(b.date)}, ${hm12(b.time)} has been cancelled.${b.refund ? `\n\n💶 Refund: ${money(b.refund.amount)} (${b.refund.method})` : ''}\n\n- Hope to see you soon! 🎱`;
+  return `Assalam o Alaikum ${b.name}, we have received your booking request at *${c}* and will confirm shortly.`;
+}
+function waModal(id, st){
+  const b = S.bookings[id]; if (!b) return; st = st || b.status;
+  const msg = waMsg(b, st);
+  openModal(`<h3>WhatsApp ${esc(b.name)}</h3><pre class="msg">${esc(msg)}</pre>
+    <div class="mact"><button class="btn" onclick="closeModal()">Close</button><button class="btn" id="wa_copy">Copy message</button>
+    <a class="btn primary" href="${waLink(b.phone, msg)}" target="_blank" rel="noopener" onclick="setTimeout(closeModal,300)">Open WhatsApp</a></div>`);
+  $('#wa_copy').onclick = () => copyText(msg, 'Message');
+}
+async function viewShot(id){
+  openModal(`<h3>Payment proof</h3><div id="shotBox" class="empty">Loading…</div><div class="mact"><button class="btn" onclick="closeModal()">Close</button></div>`);
+  try { const src = await DB.get('shots/' + id); const box = $('#shotBox'); if (!box) return;
+    box.outerHTML = src ? `<img class="shot" src="${esc(src)}" alt="Payment screenshot">` : `<div class="empty">${S.bookings[id] && S.bookings[id].shotDeleted ? 'Screenshot was deleted to free up storage.' : 'Screenshot not found.'}</div>`;
+  } catch(e) { toast(e.message, 1); }
+}
+async function delBooking(id){
+  const b = S.bookings[id]; if (!b || !confirm(`Delete booking of ${b.name}?`)) return;
+  try { await DB.update('', {['bookings/' + id]:null, ['shots/' + id]:null, ['meta/shots/' + id]:null, [`slots/${b.date}/${id}`]:null}); toast('Deleted'); } catch(e) { toast(e.message, 1); }
+}
+
+/* ---------------- database storage meter (admin) ----------------
+   Firebase free (Spark) plan: 1 GB. Sab se zyada jagah payment screenshots leti hain.
+   meta/shots/{bookingId} = {size, date} — har screenshot ka chhota record, taake poori image download kiye baghair hisaab ho sake. */
+const DB_LIMIT = 1024 * 1024 * 1024;
+const jsonSize = v => v == null ? 0 : new Blob([JSON.stringify(v)]).size;
+const mb = b => (b / 1048576 >= 100 ? Math.round(b / 1048576) : (b / 1048576).toFixed(1)) + ' MB';
+/* sirf keys gino, data download na ho (REST shallow) */
+async function countKeys(path){
+  if (DEMO) { const v = await DB.get(path); return v ? Object.keys(v).length : 0; }
+  const tok = await firebase.auth().currentUser.getIdToken();
+  const r = await fetch(`${FIREBASE_CONFIG.databaseURL}/${path}.json?shallow=true&auth=${encodeURIComponent(tok)}`);
+  if (!r.ok) throw new Error('Could not read storage (' + r.status + ')');
+  const v = await r.json(); return v && typeof v === 'object' ? Object.keys(v).length : 0;
+}
+/* purane screenshots jin ka meta record nahi (is update se pehle wale) — ek dafa size naap kar meta likh do */
+async function syncShotMeta(){
+  const [bk, meta] = await Promise.all([DB.get('bookings'), DB.get('meta/shots')]); const m = meta || {};
+  const miss = Object.entries(bk || {}).filter(([id, b]) => b && b.hasShot && !m[id]).slice(0, 40);
+  for (const [id, b] of miss) { const s = await DB.get('shots/' + id);
+    if (s) { const x = {size:String(s).length, date:b.createdAt ? bizDate(b.createdAt) : (b.date || bizDate(DB.now()))}; await DB.set('meta/shots/' + id, x); m[id] = x; }
+    else await DB.update('bookings/' + id, {hasShot:false}); }
+  return {bk:bk || {}, m};
+}
+async function measureStorage(){
+  const {bk, m} = await syncShotMeta();
+  const shotB = Object.values(m).reduce((a, x) => a + (+x.size || 0), 0);
+  const today = Object.values(S.sessions || {}), avg = today.length ? jsonSize(today) / today.length : 1200;
+  const nS = await countKeys('sessions'), cbk = await DB.get('cashbook');
+  const parts = {shots:shotB, sessions:Math.round(nS * avg), bookings:jsonSize(bk) + jsonSize(m), khata:jsonSize(S.khata), other:jsonSize(cbk) + jsonSize(S.settings) + jsonSize(S.tables) + jsonSize(S.canteen)};
+  const total = Object.values(parts).reduce((a, b) => a + b, 0);
+  const res = {total, pct:total / DB_LIMIT, parts, nShots:Object.keys(m).length, nSessions:nS, bk, m, at:DB.now()};
+  S.storage = res; try { localStorage.setItem('a22_sto', JSON.stringify({pct:res.pct, at:res.at})); } catch(e) {}
+  return res;
+}
+function viewStorageCard(){
+  return `<div class="card"><div class="cardhead"><h4>💾 Database storage</h4><button class="btn sm" onclick="loadStorage()">Refresh</button></div><div id="stoBox"><div class="mute sm">Checking…</div></div></div>`;
+}
+async function loadStorage(){
+  const el = $('#stoBox'); if (!el) return; el.innerHTML = `<div class="mute sm">Checking…</div>`;
+  let r; try { r = await measureStorage(); } catch(e) { if ($('#stoBox')) $('#stoBox').innerHTML = `<div class="mute sm">${esc(e.message)}</div>`; return; }
+  if (!$('#stoBox')) return;
+  const p = Math.min(1, r.pct), pc = r.pct * 100, col = pc >= 85 ? 'var(--red)' : pc >= 60 ? 'var(--goldbtn)' : 'var(--felt)';
+  const row = (l, b, n) => `<div><span>${l}${n != null ? ` <span class="mute sm">(${n})</span>` : ''}</span><b>${mb(b)}</b></div>`;
+  $('#stoBox').innerHTML = `
+    <div class="stobar"><i style="width:${Math.max(p * 100, .6).toFixed(1)}%;background:${col}"></i></div>
+    <div class="stotxt"><b>${mb(r.total)}</b> of 1 GB used <span class="mute">(${pc < 1 ? pc.toFixed(2) : pc.toFixed(0)}%)</span></div>
+    ${pc >= 80 ? `<div class="stowarn">⚠️ Storage is almost full. Please contact your software provider (Tech Solutions) to clean old data.</div>` : ''}
+    <div class="rows" style="margin:10px 0 14px">${row('🖼️ Payment screenshots', r.parts.shots, r.nShots)}${row('🧾 Sales records', r.parts.sessions, r.nSessions)}
+      ${row('📅 Bookings', r.parts.bookings)}${row('📒 Khata', r.parts.khata)}${row('⚙️ Settings, CashBook, other', r.parts.other)}</div>
+    <p class="mute sm" style="margin-bottom:12px">This is an estimate. The exact figure is in Firebase → Realtime Database → Usage. Free plan limit is 1 GB.</p>
+    <h4 style="margin-bottom:6px">Free up space</h4>
+    <div class="row2"><label>Delete payment screenshots older than<select id="sto_days"><option value="30">30 days</option><option value="60" selected>60 days</option><option value="90">90 days</option><option value="0">All (except pending)</option></select></label>
+      <div style="display:flex;align-items:flex-end;padding-bottom:12px"><button class="btn danger full" id="sto_del">Delete screenshots</button></div></div>
+    <p class="mute sm">Only the screenshot images are deleted. Bookings, sales, khata and reports stay as they are. Screenshots of pending bookings are never deleted.</p>`;
+  $('#sto_del').onclick = () => delOldShots(+$('#sto_days').value, r);
+}
+async function delOldShots(days, r){
+  const cut = days ? addDays(bizDate(DB.now()), -days) : '9999-12-31';
+  const ids = Object.entries(r.m).filter(([id, x]) => { const b = r.bk[id]; return (!b || b.status !== 'pending') && (!days || String(x.date) < cut); }).map(([id]) => id);
+  if (!ids.length) return toast('No screenshots to delete for this period');
+  const size = ids.reduce((a, id) => a + (+r.m[id].size || 0), 0);
+  if (!confirm(`Delete ${ids.length} screenshot(s) (about ${mb(size)})? This cannot be undone.`)) return;
+  const btn = $('#sto_del'); if (btn) btn.disabled = true;
+  try { for (let i = 0; i < ids.length; i += 100) { const up = {};
+      ids.slice(i, i + 100).forEach(id => { up['shots/' + id] = null; up['meta/shots/' + id] = null; if (r.bk[id]) { up[`bookings/${id}/hasShot`] = false; up[`bookings/${id}/shotDeleted`] = true; } });
+      await DB.update('', up); }
+    toast(`Deleted ${ids.length} screenshot(s)`); loadStorage(); }
+  catch(e) { toast(e.message, 1); if (btn) btn.disabled = false; }
+}
+/* admin login par din mein ek dafa khud check — 80% se upar ho to Games screen par warning */
+async function autoStorageCheck(){
+  if (!isAdmin()) return; let last = null; try { last = JSON.parse(localStorage.getItem('a22_sto')); } catch(e) {}
+  if (last && DB.now() - last.at < 86400000) { S.storagePct = last.pct; return; }
+  try { const r = await measureStorage(); S.storagePct = r.pct; if (S.view === 'tables') renderView(); } catch(e) {}
+}
+
+/* ---------------- sales ---------------- */
+/* sv: ek sale record ka hisaab. Purane records (bina gCash/cCash) mein canteen-counter = canteen, baqi = game. */
+function sv(r){
+  const cash = r.cash != null ? +r.cash || 0 : (r.method === 'Cash' ? +r.amount || 0 : 0);
+  const onl = r.online != null ? +r.online || 0 : (r.method !== 'Cash' ? +r.amount || 0 : 0);
+  const isC = r.type === 'Canteen', split = r.gCash != null || r.cCash != null;
+  const gc = split ? +r.gCash || 0 : isC ? 0 : cash, go = split ? +r.gOnline || 0 : isC ? 0 : onl;
+  const cc = split ? +r.cCash || 0 : isC ? cash : 0, co = split ? +r.cOnline || 0 : isC ? onl : 0;
+  const disc = +r.discount || 0;
+  return {rec:recOf(r), cash, onl, gc, go, cc, co, g:gc + go, c:cc + co, cant:+r.canteen || 0, disc,
+    gd:r.gDisc != null ? +r.gDisc || 0 : isC ? 0 : disc, cd:r.cDisc != null ? +r.cDisc || 0 : isC ? disc : 0, bill:+(r.bill ?? r.amount) || 0,
+    k:+r.khata || 0, gk:+r.gKhata || 0, ck:+r.cKhata || 0, kp:r.type === 'KhataPay' ? recOf(r) : 0};
+}
+const playersOf = r => { const n = [...new Set((Array.isArray(r.frames) ? r.frames : Object.values(r.frames || {})).map(f => f && f.name).filter(Boolean))]; return n.length ? n.join(', ') : (r.customer || '—'); };
+const itemsOf = r => Array.isArray(r.items) ? r.items.filter(Boolean) : Object.values(r.items || {});
+const hm = m => m ? Math.floor(m / 60) + 'h ' + m % 60 + 'm' : '—';
+function viewSales(){
+  const today = bizDate(DB.now());
+  if (!isAdmin() || !S.from) { S.from = today; S.to = today; }
+  S.stab = S.stab || 'summary';
+  return `<div class="toolbar"><div class="seg">${[['summary','Summary'],['canteen','Canteen'],['bills','All bills']].map(([k, l]) => `<button class="${S.stab === k ? 'on' : ''}" onclick="S.stab='${k}';renderView()">${l}</button>`).join('')}</div>
+    ${isAdmin() ? `<input type="date" id="f_from" value="${S.from}"><span class="mute">to</span><input type="date" id="f_to" value="${S.to}">
+    <button class="btn sm primary" onclick="S.from=$('#f_from').value;S.to=$('#f_to').value;loadSales()">Show</button>` : `<b>Today · ${prettyDate(today)}</b>`}
+    <div style="flex:1"></div><button class="btn sm" onclick="exportCSV()">Export CSV</button></div><div id="salesBody"><div class="empty">Loading…</div></div>`;
+}
+async function loadSales(){
+  const from = S.from, to = S.to; let v;
+  try { v = await DB.getRange('sessions', 'date', from, to); } catch(e) { const el = $('#salesBody'); if (el) el.innerHTML = `<div class="empty">${esc(e.message)}</div>`; return; }
+  if (from !== S.from || to !== S.to) return;
+  const rows = Object.entries(v || {}).map(([id, r]) => ({id, ...r})).sort((a, b) => b.end - a.end);
+  S.salesRows = rows;
+  const el = $('#salesBody'); if (!el) return;
+  if (!rows.length) { el.innerHTML = `<div class="empty">No sales in this period.</div>`; return; }
+  el.innerHTML = S.stab === 'canteen' ? salesCanteen(rows) : S.stab === 'bills' ? salesBills(rows, from !== to) : salesSummary(rows);
+}
+function salesSummary(rows){
+  const X = rows.map(r => ({r, x:sv(r)})), sum = k => X.reduce((a, o) => a + o.x[k], 0);
+  const games = rows.filter(r => r.tableId), mins = games.reduce((a, r) => a + (+r.minutes || 0), 0);
+  const cat = {}; CATS.forEach(c => cat[c.k] = {n:0, m:0, c:0, o:0, d:0, k:0});
+  const byT = {};
+  X.forEach(({r, x}) => { if (!r.tableId) return; const k = catOf(r).k; cat[k].n++; cat[k].m += +r.minutes || 0; cat[k].c += x.gc; cat[k].o += x.go; cat[k].d += x.gd; cat[k].k += x.gk;
+    const t = r.table || '?'; byT[t] = byT[t] || {k, n:0, m:0, c:0, o:0}; byT[t].n++; byT[t].m += +r.minutes || 0; byT[t].c += x.gc; byT[t].o += x.go; });
+  const extra = (type, label) => { const L = X.filter(o => o.r.type === type && (o.x.gc || o.x.go)); if (!L.length) return null;
+    return {label, n:L.length, c:L.reduce((a, o) => a + o.x.gc, 0), o:L.reduce((a, o) => a + o.x.go, 0)}; };
+  const ex = [extra('Advance', 'Booking advances'), extra('Refund', 'Booking refunds'), extra('KhataPay', '📒 Khata recovered (games)')].filter(Boolean);
+  const kpC = X.filter(o => o.r.type === 'KhataPay'), kcC = kpC.reduce((a, o) => a + o.x.cc, 0), kcO = kpC.reduce((a, o) => a + o.x.co, 0);
+  const gC = sum('gc'), gO = sum('go'), cC = sum('cc'), cO = sum('co');
+  const row = (name, n, m, c, o, d, k) => `<tr><td>${name}</td><td class="num">${n}</td><td class="num">${m == null ? '—' : hm(m)}</td><td class="num">${money(c)}</td><td class="num">${money(o)}</td><td class="num"><b>${money(c + o)}</b></td>${d === undefined ? '' : `<td class="num">${k ? money(k) : '—'}</td><td class="num">${d ? money(d) : '—'}</td>`}</tr>`;
+  return `<div class="stats">
+    <div class="stat"><span>Total received</span><b>${money(sum('rec'))}</b></div>
+    <div class="stat"><span>Games · Cash</span><b>${money(gC)}</b></div>
+    <div class="stat"><span>Games · Online</span><b>${money(gO)}</b></div>
+    <div class="stat"><span>Canteen · Cash</span><b>${money(cC)}</b></div>
+    <div class="stat"><span>Canteen · Online</span><b>${money(cO)}</b></div>
+    <div class="stat"><span>📒 Khata given</span><b>${money(sum('k'))}</b></div>
+    <div class="stat"><span>📒 Khata recovered</span><b>${money(sum('kp'))}</b></div>
+    <div class="stat"><span>Discounts</span><b>${money(sum('disc'))}</b></div>
+    <div class="stat"><span>Play time</span><b>${Math.floor(mins / 60)}h ${mins % 60}m</b></div></div>
+    <div class="card scroll"><h4>Games vs Canteen</h4><table class="list"><thead><tr><th>Category</th><th class="num">Bills</th><th class="num">Time</th><th class="num">Cash</th><th class="num">Online</th><th class="num">Received</th><th class="num">Khata</th><th class="num">Disc.</th></tr></thead><tbody>
+      ${CATS.filter(c => cat[c.k].n).map(c => { const o = cat[c.k]; return row(`<span style="display:inline-flex;gap:8px;align-items:center"><span style="width:16px;height:16px;display:inline-flex">${c.ico}</span>${esc(c.k)}</span>`, o.n, o.m, o.c, o.o, o.d, o.k); }).join('')}
+      ${ex.map(e => row(e.label, e.n, null, e.c, e.o, 0, 0)).join('')}
+      <tr class="sub"><td>Games total</td><td class="num"></td><td class="num">${hm(mins)}</td><td class="num">${money(gC)}</td><td class="num">${money(gO)}</td><td class="num">${money(gC + gO)}</td><td class="num">${money(sum('gk'))}</td><td class="num">${money(sum('gd'))}</td></tr>
+      <tr><td>🥤 Canteen sales</td><td></td><td></td><td class="num">${money(cC - kcC)}</td><td class="num">${money(cO - kcO)}</td><td class="num"><b>${money(cC + cO - kcC - kcO)}</b></td><td class="num">${sum('ck') ? money(sum('ck')) : '—'}</td><td class="num">${sum('cd') ? money(sum('cd')) : '—'}</td></tr>
+      ${kcC + kcO ? row('📒 Khata recovered (canteen)', kpC.filter(o => o.x.c).length, null, kcC, kcO, 0, 0) : ''}
+      <tr class="sub"><td>Canteen total</td><td></td><td></td><td class="num">${money(cC)}</td><td class="num">${money(cO)}</td><td class="num">${money(cC + cO)}</td><td class="num">${money(sum('ck'))}</td><td class="num">${money(sum('cd'))}</td></tr>
+      <tr class="sub"><td>Grand total</td><td></td><td></td><td class="num">${money(gC + cC)}</td><td class="num">${money(gO + cO)}</td><td class="num">${money(sum('rec'))}</td><td class="num">${money(sum('k'))}</td><td class="num">${money(sum('disc'))}</td></tr>
+    </tbody></table></div>
+    ${Object.keys(byT).length ? `<div class="card scroll"><h4>By game</h4><table class="list"><thead><tr><th>Game</th><th class="num">Bills</th><th class="num">Time</th><th class="num">Cash</th><th class="num">Online</th><th class="num">Received</th></tr></thead><tbody>
+      ${Object.entries(byT).sort((a, b) => CATS.findIndex(c => c.k === a[1].k) - CATS.findIndex(c => c.k === b[1].k) || (b[1].c + b[1].o) - (a[1].c + a[1].o)).map(([k, o]) => row(esc(k) + ` <span class="mute sm">· ${esc(o.k)}</span>`, o.n, o.m, o.c, o.o)).join('')}</tbody></table></div>` : ''}`;
+}
+function salesCanteen(rows){
+  const L = rows.filter(r => itemsOf(r).length || +r.canteen);
+  if (!L.length) return `<div class="empty">No canteen sales in this period.</div>`;
+  const it = {}; let atGames = 0, counter = 0;
+  L.forEach(r => { itemsOf(r).forEach(i => { const k = i.name || '?'; it[k] = it[k] || {q:0, a:0}; it[k].q += +i.qty || 1; it[k].a += (+i.price || 0) * (+i.qty || 1); });
+    if (r.tableId) atGames += +r.canteen || 0; else counter += +r.canteen || 0; });
+  const X = L.map(r => ({r, x:sv(r)})), sum = k => X.reduce((a, o) => a + o.x[k], 0), gross = atGames + counter;
+  const kRec = rows.filter(r => r.type === 'KhataPay').reduce((a, r) => a + sv(r).c, 0);
+  return `<div class="stats">
+    <div class="stat"><span>Canteen sale (items)</span><b>${money(gross)}</b></div>
+    <div class="stat"><span>Cash</span><b>${money(sum('cc'))}</b></div>
+    <div class="stat"><span>Online</span><b>${money(sum('co'))}</b></div>
+    <div class="stat"><span>Discount</span><b>${money(sum('cd'))}</b></div>
+    <div class="stat"><span>Received</span><b>${money(sum('c'))}</b></div>
+    <div class="stat"><span>📒 Khata given</span><b>${money(sum('ck'))}</b></div>
+    <div class="stat"><span>📒 Khata recovered</span><b>${money(kRec)}</b></div></div>
+    <div class="card scroll"><h4>Items sold</h4><table class="list"><thead><tr><th>Item</th><th class="num">Qty</th><th class="num">Amount</th></tr></thead><tbody>
+      ${Object.entries(it).sort((a, b) => b[1].a - a[1].a).map(([k, o]) => `<tr><td>${esc(k)}</td><td class="num">${o.q}</td><td class="num">${money(o.a)}</td></tr>`).join('')}
+      <tr class="sub"><td>Total</td><td class="num">${Object.values(it).reduce((a, o) => a + o.q, 0)}</td><td class="num">${money(gross)}</td></tr></tbody></table>
+      <p class="mute sm" style="margin-top:10px">At games: ${money(atGames)} · Counter: ${money(counter)}</p></div>
+    <div class="card scroll"><h4>Canteen entries</h4><table class="list"><thead><tr>${S.from !== S.to ? '<th>Date</th>' : ''}<th>Time</th><th>Where</th><th>Items</th><th class="num">Amount</th><th class="num">Cash</th><th class="num">Online</th><th class="num">Disc.</th></tr></thead><tbody>
+      ${X.map(({r, x}) => `<tr>${S.from !== S.to ? `<td>${prettyDate(r.date)}</td>` : ''}<td>${fmtTime(r.end)}</td><td>${r.tableId ? esc(r.table) : 'Counter'}</td><td>${esc(itemsOf(r).map(i => `${i.qty}× ${i.name}`).join(', '))}</td>
+        <td class="num">${money(r.canteen)}</td><td class="num">${money(x.cc)}</td><td class="num">${money(x.co)}</td><td class="num">${x.cd ? money(x.cd) : '—'}</td></tr>`).join('')}</tbody></table></div>`;
+}
+function salesBills(rows, multi){
+  return `<div class="card scroll"><h4>All bills</h4><table class="list"><thead><tr>${multi ? '<th>Date</th>' : ''}<th>Game</th><th>Category</th><th>Players</th><th>Time</th><th class="num">Min</th><th class="num">Bill</th><th class="num">Game cash</th><th class="num">Game online</th><th class="num">Canteen cash</th><th class="num">Canteen online</th><th class="num">Khata</th><th class="num">Disc.</th><th>By</th>${isAdmin() ? '<th></th>' : ''}</tr></thead><tbody>
+    ${rows.map(r => { const x = sv(r); return `<tr>${multi ? `<td>${prettyDate(r.date)}</td>` : ''}<td>${esc(r.table)}</td><td>${esc(r.tableId ? catOf(r).k : r.type === 'Canteen' ? 'Canteen' : r.type === 'KhataPay' ? 'Khata payment' : (r.cat || ''))}</td><td>${esc(playersOf(r))}${r.specialRate != null ? '<span class="tag">special rate</span>' : ''}</td><td>${r.tableId ? fmtTime(r.start) + (r.manualStart ? '✎' : '') + ' – ' + fmtTime(r.end) + (r.manualEnd ? '✎' : '') : fmtTime(r.end)}</td>
+      <td class="num">${r.minutes || '—'}</td><td class="num">${money(x.bill)}</td><td class="num">${money(x.gc)}</td><td class="num">${money(x.go)}</td><td class="num">${money(x.cc)}</td><td class="num">${money(x.co)}</td><td class="num">${x.k ? money(x.k) : '—'}</td><td class="num">${x.disc ? money(x.disc) : '—'}</td><td>${esc(r.by)}</td>
+      ${isAdmin() ? `<td><button class="btn sm ghost" onclick="delSession('${r.id}')">✕</button></td>` : ''}</tr>`; }).join('')}</tbody></table></div>`;
+}
+async function delSession(id){ if (!confirm('Delete this sale entry?')) return; try { await DB.remove('sessions/' + id); toast('Deleted'); loadSales(); } catch(e) { toast(e.message, 1); } }
+function exportCSV(){
+  const rows = S.salesRows || []; if (!rows.length) return toast('Nothing to export', 1);
+  const head = ['Date','Game','Category','Players','Start','End','Minutes','Game amount','Canteen amount','Bill','Advance used','Game cash','Game online','Canteen cash','Canteen online','Total cash','Total online','Received','Khata (pending)','Discount','Special rate /min','Manual time','Canteen items','By'];
+  const lines = [head, ...rows.slice().reverse().map(r => { const x = sv(r); return [r.date, r.table, r.tableId ? catOf(r).k : r.type === 'Canteen' ? 'Canteen' : r.type === 'KhataPay' ? 'Khata payment' : (r.cat || ''), playersOf(r), fmtTime(r.start), fmtTime(r.end), r.minutes, r.game ?? '', x.cant, x.bill, r.advance || '',
+    x.gc, x.go, x.cc, x.co, x.cash, x.onl, x.rec, x.k || '', x.disc, r.specialRate != null ? nfmt(r.specialRate) : '', (r.manualStart ? 'start ' : '') + (r.manualEnd ? 'end' : ''), itemsOf(r).map(i => `${i.qty}x ${i.name}`).join('; '), r.by]; })]
+    .map(a => a.map(x => `"${String(x ?? '').replace(/"/g, '""')}"`).join(','));
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['﻿' + lines.join('\n')], {type:'text/csv'}));
+  a.download = `arena22_sales_${S.from}_to_${S.to}.csv`; document.body.appendChild(a); a.click(); a.remove();
+}
+
+/* ---------------- cashbook (admin) ----------------
+   cashbook/opening = {date, cash, online}  — opening balances, is date se hisaab shuru
+   cashbook/entries/{id} = {date, kind:'in'|'out'|'c2o'|'o2c', book:'cash'|'online', amount, desc, by, at}
+   Sales khud-ba-khud aati hain (Games / Canteen / Advances / Refunds — cash aur online alag). */
+const CB_KINDS = {'cash-in':['in','cash','Cash in'], 'cash-out':['out','cash','Cash out / expense'], 'online-in':['in','online','Online in'], 'online-out':['out','online','Online out / expense'],
+  'c2o':['c2o','','Cash deposited to online/bank'], 'o2c':['o2c','','Cash withdrawn from online/bank']};
+function viewCashbook(){
+  const today = bizDate(DB.now());
+  if (!S.cbFrom) { S.cbFrom = addDays(today, -6); S.cbTo = today; }
+  S.cbBook = S.cbBook || 'cash';
+  return `<div class="toolbar"><div class="seg">${[['cash','💵 Cash book'],['online','🏦 Online book']].map(([k, l]) => `<button class="${S.cbBook === k ? 'on' : ''}" onclick="S.cbBook='${k}';renderView()">${l}</button>`).join('')}</div>
+    <input type="date" id="cb_from" value="${S.cbFrom}"><span class="mute">to</span><input type="date" id="cb_to" value="${S.cbTo}">
+    <button class="btn sm primary" onclick="S.cbFrom=$('#cb_from').value;S.cbTo=$('#cb_to').value;loadCashbook()">Show</button>
+    <div style="flex:1"></div><button class="btn sm" onclick="openingModal()">Opening balances</button><button class="btn sm primary" onclick="cbEntryModal()">+ Entry</button></div>
+    <div id="cbBody"><div class="empty">Loading…</div></div>`;
+}
+/* ek book (cash/online) ke liye saari movements: {date, desc, in, out, id?, o} */
+function cbMoves(book, ses, ents){
+  const mv = [], day = {};
+  Object.values(ses || {}).forEach(r => { const x = sv(r), d = r.date; if (!d) return; day[d] = day[d] || {g:0, c:0, a:0, rf:0, k:0};
+    const gv = book === 'cash' ? x.gc : x.go, cv = book === 'cash' ? x.cc : x.co;
+    if (r.type === 'KhataPay') { day[d].k += gv + cv; return; }
+    if (r.type === 'Advance') day[d].a += gv; else if (r.type === 'Refund') day[d].rf += gv; else day[d].g += gv;
+    day[d].c += cv; });
+  Object.entries(day).forEach(([d, o]) => {
+    if (o.g) mv.push({date:d, o:0, desc:'Games sales', in:Math.max(0, o.g), out:Math.max(0, -o.g)});
+    if (o.c) mv.push({date:d, o:1, desc:'Canteen sales', in:Math.max(0, o.c), out:Math.max(0, -o.c)});
+    if (o.a) mv.push({date:d, o:2, desc:'Booking advances', in:o.a, out:0});
+    if (o.rf) mv.push({date:d, o:3, desc:'Booking refunds', in:0, out:-o.rf});
+    if (o.k) mv.push({date:d, o:4, desc:'Khata recovered', in:o.k, out:0}); });
+  Object.entries(ents || {}).forEach(([id, e]) => { const a = +e.amount || 0; let i = 0, o = 0, desc = e.desc || '';
+    if (e.kind === 'in' && e.book === book) i = a; else if (e.kind === 'out' && e.book === book) o = a;
+    else if (e.kind === 'c2o') { if (book === 'cash') o = a; else i = a; desc = desc || 'Deposit to online/bank'; }
+    else if (e.kind === 'o2c') { if (book === 'cash') i = a; else o = a; desc = desc || 'Withdrawn from online/bank'; }
+    else return;
+    mv.push({date:e.date, o:5, at:e.at || 0, desc, in:i, out:o, id, kind:e.kind}); });
+  return mv.sort((a, b) => a.date.localeCompare(b.date) || a.o - b.o || (a.at || 0) - (b.at || 0));
+}
+async function loadCashbook(){
+  const el = $('#cbBody'); if (!el) return;
+  let op, ents, ses;
+  try { op = await DB.get('cashbook/opening'); } catch(e) { el.innerHTML = `<div class="empty">${esc(e.message)}</div>`; return; }
+  if (!op || !op.date) { el.innerHTML = `<div class="card" style="text-align:center"><h4>Set opening balances first</h4><p class="mute" style="margin-bottom:12px">Enter how much cash is in the drawer and how much is in the online account on the day you start.</p><button class="btn primary" onclick="openingModal()">Set opening balances</button></div>`; return; }
+  const to = S.cbTo < op.date ? op.date : S.cbTo, from = S.cbFrom < op.date ? op.date : S.cbFrom;
+  try { [ents, ses] = await Promise.all([DB.getRange('cashbook/entries', 'date', op.date, to), DB.getRange('sessions', 'date', op.date, to)]); }
+  catch(e) { el.innerHTML = `<div class="empty">${esc(e.message)}</div>`; return; }
+  if (!$('#cbBody')) return;
+  const bal = book => { let b = +op[book] || 0; cbMoves(book, ses, ents).forEach(m => b += m.in - m.out); return b; };
+  const book = S.cbBook, all = cbMoves(book, ses, ents);
+  let open = +op[book] || 0; all.filter(m => m.date < from).forEach(m => open += m.in - m.out);
+  const rows = all.filter(m => m.date >= from && m.date <= to);
+  let run = open; const tin = rows.reduce((a, m) => a + m.in, 0), tout = rows.reduce((a, m) => a + m.out, 0);
+  el.innerHTML = `<div class="stats">
+    <div class="stat"><span>💵 Cash in hand (as of ${prettyDate(to)})</span><b>${money(bal('cash'))}</b></div>
+    <div class="stat"><span>🏦 Online balance (as of ${prettyDate(to)})</span><b>${money(bal('online'))}</b></div></div>
+    <div class="card scroll"><div class="cardhead"><h4>${book === 'cash' ? '💵 Cash book' : '🏦 Online book'} · ${prettyDate(from)} – ${prettyDate(to)}</h4></div>
+    <table class="list"><thead><tr><th>Date</th><th>Details</th><th class="num">In</th><th class="num">Out</th><th class="num">Balance</th><th></th></tr></thead><tbody>
+    <tr class="sub"><td>${prettyDate(from)}</td><td>Opening balance${from === op.date ? '' : ' (b/f)'}</td><td></td><td></td><td class="num">${money(open)}</td><td></td></tr>
+    ${rows.map(m => { run += m.in - m.out; return `<tr><td>${prettyDate(m.date)}</td><td>${esc(m.desc)}</td><td class="num in">${m.in ? money(m.in) : ''}</td><td class="num out">${m.out ? money(m.out) : ''}</td><td class="num">${money(run)}</td>
+      <td>${m.id ? `<button class="btn sm ghost" onclick="delCbEntry('${m.id}')">✕</button>` : ''}</td></tr>`; }).join('')}
+    <tr class="sub"><td>${prettyDate(to)}</td><td>Closing balance</td><td class="num">${money(tin)}</td><td class="num">${money(tout)}</td><td class="num">${money(run)}</td><td></td></tr>
+    </tbody></table>
+    <p class="mute sm" style="margin-top:10px">Opening set on ${prettyDate(op.date)}: Cash ${money(op.cash)} · Online ${money(op.online)}. Sales come in automatically; add expenses, deposits and other money with “+ Entry”.</p></div>`;
+}
+async function openingModal(){
+  let op = null; try { op = await DB.get('cashbook/opening'); } catch(e) {}
+  op = op || {date:bizDate(DB.now()), cash:0, online:0};
+  openModal(`<h3>Opening balances</h3>
+    <label>Start date<input type="date" id="op_date" value="${esc(op.date)}"></label>
+    <div class="row2"><label>💵 Cash opening (${CURRENCY})<input id="op_cash" type="number" inputmode="numeric" value="${esc(op.cash)}"></label>
+    <label>🏦 Online opening (${CURRENCY})<input id="op_onl" type="number" inputmode="numeric" value="${esc(op.online)}"></label></div>
+    <p class="mute sm" style="margin:-4px 0 12px">Cash in the drawer and money in the online account at the start of this business day. CashBook counts from this date.</p>
+    <div class="mact"><button class="btn" onclick="closeModal()">Cancel</button><button class="btn primary" id="op_go">Save</button></div>`);
+  $('#op_go').onclick = async () => { const v = {date:$('#op_date').value, cash:+$('#op_cash').value || 0, online:+$('#op_onl').value || 0, by:S.role, at:DB.now()};
+    if (!v.date) return toast('Select a date', 1);
+    try { await DB.set('cashbook/opening', v); closeModal(); toast('Opening balances saved'); if (S.cbFrom < v.date) S.cbFrom = v.date; renderView(); } catch(e) { toast(e.message, 1); } };
+}
+function cbEntryModal(){
+  const def = S.cbBook === 'online' ? 'online-out' : 'cash-out';
+  openModal(`<h3>CashBook entry</h3>
+    <label>Type<select id="ce_k">${Object.entries(CB_KINDS).map(([k, v]) => `<option value="${k}" ${k === def ? 'selected' : ''}>${v[2]}</option>`).join('')}</select></label>
+    <div class="row2"><label>Date<input type="date" id="ce_date" value="${bizDate(DB.now())}"></label>
+    <label>Amount (${CURRENCY})<input id="ce_amt" type="number" min="1" inputmode="numeric" autofocus></label></div>
+    <label>Details<input id="ce_desc" maxlength="80" placeholder="e.g. Electricity bill, staff salary, chalk"></label>
+    <div class="mact"><button class="btn" onclick="closeModal()">Cancel</button><button class="btn primary" id="ce_go">Save</button></div>`);
+  $('#ce_go').onclick = async () => { const k = CB_KINDS[$('#ce_k').value], amt = +$('#ce_amt').value || 0, date = $('#ce_date').value, desc = $('#ce_desc').value.trim();
+    if (amt <= 0) return toast('Enter an amount', 1); if (!date) return toast('Select a date', 1);
+    if ((k[0] === 'in' || k[0] === 'out') && !desc) return toast('Enter details', 1);
+    try { await DB.push('cashbook/entries', {kind:k[0], book:k[1], amount:amt, date, desc, by:S.role, at:DB.now()}); closeModal(); toast('Saved'); loadCashbook(); } catch(e) { toast(e.message, 1); } };
+}
+async function delCbEntry(id){ if (!confirm('Delete this CashBook entry?')) return; try { await DB.remove('cashbook/entries/' + id); toast('Deleted'); loadCashbook(); } catch(e) { toast(e.message, 1); } }
+
+/* ---------------- settings (admin) ---------------- */
+function viewSettings(){
+  const s = S.settings;
+  return `<div class="card"><h4>Club</h4>
+    <div class="row2"><label>Club name<input id="s_name" value="${esc(s.clubName)}"></label>
+    <label>Club WhatsApp number<input id="s_wa" value="${esc(s.whatsapp)}" placeholder="03xx xxxxxxx"></label></div>
+    <div class="row2"><label>Opening time<input type="time" id="s_open" value="${esc(s.openTime)}"></label><label>Closing time<input type="time" id="s_close" value="${esc(s.closeTime)}"></label></div>
+    <div class="row2"><label>Business day starts at (hour 0–23)<input type="number" id="s_dsh" min="0" max="23" value="${esc(s.dayStartHour)}"></label>
+    <label>Round game bill up to nearest (${CURRENCY}, 0 = off)<input type="number" id="s_round" min="0" value="${esc(s.roundTo)}"></label></div>
+    <p class="mute sm">Example: business day 6 → games after midnight till 6 AM count in the previous day's sales.</p></div>
+  <div class="card"><h4>Online booking</h4>
+    <label class="chk"><input type="checkbox" id="s_bopen" ${s.bookingOpen ? 'checked' : ''}> Accept online bookings</label>
+    <label class="chk"><input type="checkbox" id="s_req" ${s.requireScreenshot ? 'checked' : ''}> Payment screenshot required</label>
+    <div class="row2"><label>Account title<input id="s_pt" value="${esc(s.payTitle)}"></label><label>Bank / App<input id="s_pb" value="${esc(s.payBank)}" placeholder="JazzCash / Easypaisa / Bank"></label></div>
+    <label>Account / mobile number<input id="s_pn" value="${esc(s.payNumber)}"></label>
+    <label>Note for customers<textarea id="s_note" rows="2">${esc(s.bookingNote)}</textarea></label>
+    <label>Booking page link<div class="linkbox"><input readonly value="${esc(bookUrl())}"><button class="btn sm" onclick="copyText(bookUrl())">Copy</button></div></label>
+    <button class="btn primary" onclick="saveSettings()">Save settings</button></div>
+  <div class="card"><h4>Peak hours</h4>
+    <p class="mute sm" style="margin-bottom:10px">Peak rate applies in these hours. Time after midnight counts in the previous day (e.g. Friday 6 PM – 2 AM ends on Saturday 2 AM).</p>
+    <div class="scroll"><table class="list peak"><thead><tr><th>Day</th><th>Peak</th><th>All day</th><th>From</th><th>To</th></tr></thead><tbody>
+    ${[1,2,3,4,5,6,0].map(d => { const c = peakCfg()[d] || {}; return `<tr><td>${DAYS[d]}</td><td><input type="checkbox" id="pk_on_${d}" ${c.on ? 'checked' : ''}></td>
+      <td><input type="checkbox" id="pk_all_${d}" ${c.all ? 'checked' : ''}></td><td><input type="time" id="pk_from_${d}" value="${esc(c.from || '18:00')}"></td><td><input type="time" id="pk_to_${d}" value="${esc(c.to || '02:00')}"></td></tr>`; }).join('')}
+    </tbody></table></div><button class="btn primary" style="margin-top:12px" onclick="saveSettings()">Save settings</button></div>
+  <div class="card"><div class="cardhead"><h4>Games</h4><button class="btn sm primary" onclick="editTable()">+ Add game</button></div><div id="tblAdmin"></div></div>
+  <div class="card"><div class="cardhead"><h4>Canteen items</h4><button class="btn sm primary" onclick="editItem()">+ Add item</button></div><div id="cntAdmin"></div></div>
+  ${viewStorageCard()}
+  <div class="card danger-zone"><h4>Danger zone</h4>
+    <p class="mute sm" style="margin-bottom:12px">Reset test data deletes all sales, bookings, payment screenshots, khata, CashBook entries and running games.
+    Club settings, games, rates, peak hours, canteen items and opening balances are kept.</p>
+    <button class="btn danger" onclick="resetModal()">Reset test data</button></div>`;
+}
+async function sha256(t){ const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)); return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''); }
+function resetModal(){
+  if (!isAdmin()) return;
+  openModal(`<h3>Reset test data</h3>
+    <p class="mute sm" style="margin-bottom:12px">All sales, bookings, screenshots, khata and CashBook entries will be deleted permanently. Running games will be cleared.</p>
+    <label>Reset password<input type="password" id="rs_pw" autocomplete="off" autofocus></label>
+    <div class="mact"><button class="btn" onclick="closeModal()">Cancel</button><button class="btn danger" id="rs_go">Reset</button></div>`);
+  const go = async () => {
+    const btn = $('#rs_go'); btn.disabled = true;
+    try {
+      if (!window.crypto || !crypto.subtle) throw new Error('Open the app over https to use reset');
+      if (await sha256($('#rs_pw').value) !== RESET_HASH) { btn.disabled = false; return toast('Wrong reset password', 1); }
+      if (!confirm('Delete ALL sales, bookings and CashBook entries? This cannot be undone.')) { btn.disabled = false; return; }
+      const up = {sessions:null, bookings:null, shots:null, slots:null, khata:null, 'meta/shots':null, 'cashbook/entries':null};
+      Object.keys(S.tables || {}).forEach(id => Object.assign(up, {[`tables/${id}/status`]:'free', [`tables/${id}/live`]:null, [`tables/${id}/start`]:null, [`tables/${id}/customer`]:null, [`tables/${id}/startedBy`]:null}));
+      await DB.update('', up); closeModal(); toast('Test data cleared');
+    } catch(e) { toast(e.message, 1); btn.disabled = false; }
+  };
+  $('#rs_go').onclick = go; $('#rs_pw').onkeydown = e => { if (e.key === 'Enter') go(); };
+}
+async function saveSettings(){
+  const v = {clubName:$('#s_name').value.trim() || DEF.clubName, whatsapp:$('#s_wa').value.trim(), openTime:$('#s_open').value || DEF.openTime,
+    closeTime:$('#s_close').value || DEF.closeTime, dayStartHour:Math.min(23, Math.max(0, +$('#s_dsh').value || 0)), roundTo:Math.max(0, +$('#s_round').value || 0),
+    bookingOpen:$('#s_bopen').checked, requireScreenshot:$('#s_req').checked, payTitle:$('#s_pt').value.trim(), payBank:$('#s_pb').value.trim(),
+    payNumber:$('#s_pn').value.trim(), bookingNote:$('#s_note').value.trim(), peak:{}};
+  for (let d = 0; d < 7; d++) v.peak[d] = {on:$('#pk_on_' + d).checked, all:$('#pk_all_' + d).checked, from:$('#pk_from_' + d).value || '18:00', to:$('#pk_to_' + d).value || '02:00'};
+  try { await DB.update('settings', v); toast('Settings saved'); } catch(e) { toast(e.message, 1); }
+}
+function renderTablesAdmin(){
+  const el = $('#tblAdmin'); if (!el) return; const list = sortedTables();
+  el.innerHTML = list.length ? `<div class="scroll"><table class="list"><thead><tr><th>Name</th><th>Category</th><th class="num">Rate</th><th></th></tr></thead><tbody>
+    ${CATS.map(c => list.filter(t => catOf(t) === c)).flat().map(t => `<tr><td>${esc(t.name)}</td><td>${esc(catOf(t).k)}</td><td class="num">${rateTxt(t)}</td>
+      <td class="num"><button class="btn sm" onclick="editTable('${t.id}')">Edit</button> <button class="btn sm ghost" onclick="delTable('${t.id}')">Delete</button></td></tr>`).join('')}
+    </tbody></table></div>` : `<div class="empty">No games yet.</div>`;
+}
+function editTable(id){
+  const t = id ? S.tables[id] : {name:'', type:'Snooker', unit:'min', ppm:8, ppmPeak:10};
+  const cur = catOf(t).k;
+  openModal(`<h3>${id ? 'Edit' : 'Add'} game</h3>
+    <label>Name<input id="t_name" value="${esc(t.name)}" placeholder="e.g. Snooker 1, PS5 - A" autofocus></label>
+    <div class="row2"><label>Category<select id="t_type">${CATS.map(c => `<option ${c.k === cur ? 'selected' : ''}>${c.k}</option>`).join('')}</select></label>
+    <label>Rate is<select id="t_unit"><option value="min" ${!isHr(t) ? 'selected' : ''}>Per minute</option><option value="hr" ${isHr(t) ? 'selected' : ''}>Per hour</option></select></label></div>
+    <div class="row2"><label>Off-peak rate <span class="t_u"></span><input id="t_rate" type="number" min="0" step="0.01" value="${esc(showRate(t, ppmOf(t)))}" inputmode="decimal"></label>
+    <label>Peak rate <span class="t_u"></span><input id="t_peak" type="number" min="0" step="0.01" value="${esc(showRate(t, ppmPeakOf(t)))}" inputmode="decimal"></label></div>
+    <p class="mute sm" style="margin:-6px 0 12px" id="t_hint"></p>
+    <div class="mact"><button class="btn" onclick="closeModal()">Cancel</button><button class="btn primary" id="t_save">Save</button></div>`);
+  let unit = isHr(t) ? 'hr' : 'min';
+  const hint = () => { const hr = $('#t_unit').value === 'hr'; document.querySelectorAll('.t_u').forEach(e => e.textContent = `/ ${hr ? 'hour' : 'min'} (${CURRENCY})`);
+    $('#t_hint').textContent = (hr ? 'Charged per minute: e.g. 600 per hour, 30 min played = ' + CURRENCY + ' 300.' : 'Example: 10 per min = ' + CURRENCY + ' 600 per hour.') + ' Peak hours are set in Settings → Peak hours.'; };
+  $('#t_unit').onchange = () => { const nu = $('#t_unit').value, f = nu === 'hr' ? 60 : 1 / 60;   /* unit badle to value convert */
+    ['t_rate','t_peak'].forEach(k => { const e = $('#' + k); if (e.value !== '') e.value = nfmt(+e.value * f); }); unit = nu; hint(); };
+  hint();
+  $('#t_save').onclick = async () => {
+    const hr = $('#t_unit').value === 'hr', d = hr ? 60 : 1, r = +$('#t_rate').value || 0, pk = $('#t_peak').value === '' ? r : +$('#t_peak').value || 0;
+    const v = {name:$('#t_name').value.trim(), type:$('#t_type').value, unit:hr ? 'hr' : 'min', ppm:r / d, ppmPeak:pk / d, rate:null};
+    if (!v.name) return toast('Enter a game name', 1);
+    try {
+      if (id) await DB.update('tables/' + id, v);
+      else await DB.push('tables', {...v, status:'free', order:Math.max(0, ...sortedTables().map(x => x.order || 0)) + 1});
+      closeModal(); toast('Saved');
+    } catch(e) { toast(e.message, 1); }
+  };
+}
+function renderCanteenAdmin(){
+  const el = $('#cntAdmin'); if (!el) return; const list = canteenList();
+  el.innerHTML = list.length ? `<div class="scroll"><table class="list"><thead><tr><th>Item</th><th>Category</th><th class="num">Price</th><th></th></tr></thead><tbody>
+    ${list.map(c => `<tr><td>${esc(c.emoji || '🍽️')} ${esc(c.name)}</td><td>${esc(ccatOf(c))}</td><td class="num">${money(c.price)}</td>
+      <td class="num"><button class="btn sm" onclick="editItem('${c.id}')">Edit</button> <button class="btn sm ghost" onclick="delItem('${c.id}')">Delete</button></td></tr>`).join('')}
+    </tbody></table></div>` : `<div class="empty">No canteen items yet.</div>`;
+}
+function editItem(id){
+  const c = id ? (S.canteen || {})[id] : {name:'', price:'', cat:'Drinks', emoji:'🥤'};
+  const cats = [...new Set([...DEF_CCATS, ...canteenList().map(ccatOf)])];
+  let emo = c.emoji || '🍽️';
+  openModal(`<h3>${id ? 'Edit' : 'Add'} canteen item</h3>
+    <label>Item name<input id="ci_name" value="${esc(c.name)}" placeholder="Cold drink" autofocus></label>
+    <div class="row2"><label>Price (${CURRENCY})<input id="ci_price" type="number" min="0" value="${esc(c.price)}" inputmode="numeric"></label>
+    <label>Category<input id="ci_cat" list="ci_cats" value="${esc(ccatOf(c))}"><datalist id="ci_cats">${cats.map(x => `<option value="${esc(x)}">`).join('')}</datalist></label></div>
+    <label>Icon</label><div class="emopick" id="ci_emo">${[...new Set([emo, ...CEMO])].map(e => `<button type="button" class="${e === emo ? 'on' : ''}" data-e="${esc(e)}">${esc(e)}</button>`).join('')}</div>
+    <div class="mact"><button class="btn" onclick="closeModal()">Cancel</button><button class="btn primary" id="ci_save">Save</button></div>`);
+  $('#ci_emo').onclick = e => { const b = e.target.closest('[data-e]'); if (!b) return; emo = b.dataset.e; document.querySelectorAll('#ci_emo button').forEach(x => x.classList.toggle('on', x === b)); };
+  $('#ci_save').onclick = async () => {
+    const v = {name:$('#ci_name').value.trim(), price:+$('#ci_price').value || 0, cat:$('#ci_cat').value.trim() || 'Other', emoji:emo};
+    if (!v.name) return toast('Enter item name', 1);
+    try { if (id) await DB.update('canteen/' + id, v); else await DB.push('canteen', v); closeModal(); toast('Saved'); } catch(e) { toast(e.message, 1); }
+  };
+}
+async function delItem(id){ const c = (S.canteen || {})[id]; if (!c || !confirm(`Delete ${c.name}?`)) return; try { await DB.remove('canteen/' + id); toast('Deleted'); } catch(e) { toast(e.message, 1); } }
+async function delTable(id){
+  const t = S.tables[id]; if (!t) return;
+  if (liveOf(t)) return toast('Stop the table first', 1);
+  if (!confirm(`Delete ${t.name}? Old sales stay saved.`)) return;
+  try { await DB.remove('tables/' + id); toast('Deleted'); } catch(e) { toast(e.message, 1); }
+}
+
+/* ---------------- customer booking page ---------------- */
+async function startBook(){
+  try { const [st, tb] = await Promise.all([DB.get('settings'), DB.get('tables')]); S.settings = {...DEF, ...(st || {})}; S.tables = tb || {}; }
+  catch(e) { $('#app').innerHTML = `<div class="center"><div class="empty">Could not load. Check internet and refresh.</div></div>`; return; }
+  renderBook();
+}
+function renderBook(){
+  const s = S.settings, tables = sortedTables(), today = bizDate(DB.now());
+  const hero = `<div class="hero">${logoImg('big')}<h1 class="clubName">${esc(s.clubName)}</h1><p>Book your game online</p></div>`;
+  if (!s.bookingOpen || !tables.length) {
+    $('#app').innerHTML = `${themeBtn('float')}<div class="bookwrap">${hero}<div class="card" style="text-align:center"><p>${!tables.length ? 'Games are not set up yet. Please check back soon.' : 'Online booking is closed right now.'}</p>
+      ${s.whatsapp ? `<a class="btn gold" style="margin-top:12px" href="${waLink(s.whatsapp)}" target="_blank" rel="noopener">Contact us on WhatsApp</a>` : ''}</div></div>`; return;
+  }
+  $('#app').innerHTML = `${themeBtn('float')}<div class="bookwrap">${hero}<form id="bf" class="card">
+    <div class="row2"><label>Your name*<input id="b_name" required maxlength="40" autocomplete="name"></label>
+    <label>WhatsApp number*<input id="b_phone" required inputmode="tel" placeholder="03xx xxxxxxx" autocomplete="tel"></label></div>
+    <div class="row2"><label>Game*<select id="b_cat">${CATS.filter(c => tables.some(t => catOf(t) === c)).map(c => `<option>${c.k}</option>`).join('')}</select></label>
+    <label>Table / station*<select id="b_table"></select></label></div>
+    <div class="mute sm" id="b_rate" style="margin:-6px 0 12px"></div>
+    <div class="row2"><label>Date*<input type="date" id="b_date" min="${today}" max="${addDays(today, 30)}" value="${today}" required></label>
+    <label>Duration<select id="b_hours">${[1, 1.5, 2, 2.5, 3, 4].map(h => `<option value="${h}">${h} hour${h > 1 ? 's' : ''}</option>`).join('')}</select></label></div>
+    <label>Start time*<select id="b_time" required></select></label>
+    <div class="est"><span>Estimated amount</span><b id="b_est">—</b></div>
+    ${s.payNumber ? `<div class="pay"><div class="mute sm">Send advance payment to</div><b>${esc(s.payNumber)}</b><div>${esc(s.payTitle)}${s.payBank ? ' · ' + esc(s.payBank) : ''}</div></div>` : ''}
+    <label>Payment screenshot${s.requireScreenshot ? '*' : ' (optional)'}<input type="file" id="b_shot" accept="image/*" ${s.requireScreenshot ? 'required' : ''}></label>
+    <label>Note (optional)<textarea id="b_note" rows="2" maxlength="200"></textarea></label>
+    ${s.bookingNote ? `<p class="mute sm" style="margin-bottom:12px">${esc(s.bookingNote)}</p>` : ''}
+    <button class="btn gold full" id="b_btn">Send booking request</button></form>
+    <p class="foot">Staff? <a href="#/">Login here</a></p></div>`;
+  const fillT = () => { const c = $('#b_cat').value; $('#b_table').innerHTML = tables.filter(t => catOf(t).k === c).map(t => `<option value="${t.id}">${esc(t.name)}</option>`).join(''); };
+  const showR = () => { const t = S.tables[$('#b_table').value]; $('#b_rate').textContent = t ? 'Rate: ' + rateTxt(t) + (hasPeak(t) ? ' (peak hours)' : '') : ''; };
+  fillT(); showR();
+  $('#b_cat').onchange = () => { fillT(); showR(); refreshSlots(); };
+  $('#b_table').onchange = () => { showR(); refreshSlots(); };
+  ['b_date','b_hours'].forEach(i => $('#' + i).onchange = refreshSlots); $('#b_time').onchange = updEst;
+  $('#bf').onsubmit = submitBooking;
+  refreshSlots();
+}
+function updEst(){
+  const t = S.tables[$('#b_table').value], date = $('#b_date').value, time = $('#b_time').value, hrs = +$('#b_hours').value;
+  if (!t) return $('#b_est').textContent = '—';
+  if (!date || !time) return $('#b_est').textContent = hasPeak(t) ? 'Select time' : money(roundBill(amtOf(hrs * 60, ppmOf(t))));
+  const s = bookTs({date, time}); $('#b_est').textContent = money(roundBill(priceSegs(t, [[s, s + hrs * 3600000]]).amount));
+}
+async function refreshSlots(){
+  const s = S.settings, sel = $('#b_time'), date = $('#b_date').value, tid = $('#b_table').value, hrs = +$('#b_hours').value, t = S.tables[tid];
+  updEst();
+  if (!date) { sel.innerHTML = '<option value="">Select a date first</option>'; return; }
+  sel.innerHTML = '<option value="">Loading…</option>';
+  let taken = {}; try { taken = (await DB.get('slots/' + date)) || {}; } catch(e) {}
+  if ($('#b_date').value !== date || $('#b_table').value !== tid || +$('#b_hours').value !== hrs) return;
+  const o = hhmm2m(s.openTime); let c = hhmm2m(s.closeTime); if (c <= o) c += 1440;
+  const base = new Date(date + 'T00:00:00').getTime(), now = DB.now();
+  const busy = Object.values(taken).filter(x => x && x.tableId === tid).map(x => [tmin(x.time), x.hours]);
+  let opts = '', any = false;
+  for (let m = o; m + hrs * 60 <= c; m += 30) {
+    if (base + m * 60000 < now + 15 * 60000) continue;
+    const hh = pad(Math.floor(m / 60) % 24) + ':' + pad(m % 60), clash = busy.some(([a, h]) => overlap(a, h, m, hrs));
+    if (!clash) any = true;
+    opts += `<option value="${hh}" ${clash ? 'disabled' : ''}>${hm12(hh)}${clash ? ' — booked' : ''}</option>`;
+  }
+  sel.innerHTML = any ? '<option value="">Select time</option>' + opts : '<option value="">No slots available — try another date</option>';
+  updEst();
+}
+function compress(file){
+  return new Promise((res, rej) => { const img = new Image(), url = URL.createObjectURL(file);
+    img.onload = () => { const k = Math.min(1, 1000 / Math.max(img.width, img.height)), cv = document.createElement('canvas');
+      cv.width = Math.round(img.width * k); cv.height = Math.round(img.height * k); cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height);
+      URL.revokeObjectURL(url); res(cv.toDataURL('image/jpeg', 0.65)); };
+    img.onerror = () => rej(new Error('Please attach a valid image')); img.src = url; });
+}
+async function submitBooking(e){
+  e.preventDefault();
+  const btn = $('#b_btn'), name = $('#b_name').value.trim(), phone = $('#b_phone').value.trim(), date = $('#b_date').value,
+    time = $('#b_time').value, hours = +$('#b_hours').value, tid = $('#b_table').value, t = S.tables[tid], f = $('#b_shot').files[0];
+  if (phone.replace(/\D/g, '').length < 10) return toast('Enter a valid WhatsApp number', 1);
+  if (!time) return toast('Please select a start time', 1);
+  if (S.settings.requireScreenshot && !f) return toast('Please attach the payment screenshot', 1);
+  btn.disabled = true; btn.textContent = 'Sending…';
+  try {
+    const shot = f ? await compress(f) : null, id = DB.key();
+    const bk = {name, phone, date, time, hours, tableId:tid, table:t.name, type:catOf(t).k, unit:t.unit || 'min', ppm:ppmOf(t), ppmPeak:ppmPeakOf(t), amount:roundBill(priceSegs(t, [[bookTs({date, time}), bookTs({date, time}) + hours * 3600000]]).amount),
+      note:$('#b_note').value.trim(), status:'pending', createdAt:DB.now(), hasShot:!!shot};
+    await DB.set('bookings/' + id, bk);
+    if (shot) { await DB.set('shots/' + id, shot); try { await DB.set('meta/shots/' + id, {size:shot.length, date:bizDate(DB.now())}); } catch(e) {} }
+    renderBooked(bk, id);
+  } catch(err) { toast('Could not send: ' + err.message, 1); btn.disabled = false; btn.textContent = 'Send booking request'; }
+}
+function renderBooked(b, id){
+  const s = S.settings, ref = id.slice(-6).toUpperCase();
+  const txt = `Hi, I just sent a booking request (Ref ${ref}) for ${b.table} on ${prettyDate(b.date)} at ${hm12(b.time)}. Name: ${b.name}`;
+  $('#app').innerHTML = `${themeBtn('float')}<div class="bookwrap"><div class="hero"><div class="ok-ico">✓</div><h1>Request sent!</h1>
+    <p>We'll confirm on WhatsApp after checking your payment.</p></div>
+    <div class="card"><div class="rows"><div><span>Reference</span><b>${ref}</b></div><div><span>Game</span><b>${esc(b.table)}</b></div>
+    <div><span>Date</span><b>${prettyDate(b.date)}</b></div><div><span>Time</span><b>${hm12(b.time)} · ${b.hours} hr</b></div><div><span>Amount</span><b>${money(b.amount)}</b></div></div></div>
+    ${s.whatsapp ? `<a class="btn gold full" href="${waLink(s.whatsapp, txt)}" target="_blank" rel="noopener">Message us on WhatsApp</a>` : ''}
+    <button class="btn full" style="margin-top:10px" onclick="location.reload()">Book another game</button></div>`;
+}
+
+boot();
+</script>
+</body>
+</html>
